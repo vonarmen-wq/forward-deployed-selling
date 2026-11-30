@@ -72,9 +72,18 @@ Project memory is per repository, so a team that installs this way also shares o
 
 **Your own agents:** import [`skills/forward-deployed-selling/schemas/`](skills/forward-deployed-selling/schemas/) for typed inputs and outputs, and `agents/doctrine-reviewer.md` as a reusable grader. The protocols are plain markdown.
 
+## What this plugin runs, reads and sends
+
+Everything the plugin executes is readable source in this repository.
+
+- **Two hooks**, `hooks/check-labels.sh` (Stop) and `hooks/constraint-layer.sh` (UserPromptSubmit). Each is a shell script that runs an inline Python 3 program over the hook's JSON input and the session transcript path Claude Code hands it. They read files on your machine only at the paths Claude Code passes; they write nothing, open no network connection, and read no credentials or environment variables.
+- **Four agents** (`agents/`). The research agent uses Claude Code's own WebSearch and WebFetch tools to read public web pages for the account you name; the context agent reads the CRMs, mailboxes, calendars and file stores you have connected to Claude Code, read-only, scoped to that one account. No agent calls a service of its own.
+- **Records** are written as Markdown under `fds/` in the project you run the commands in (`fds/<account>/`, `fds/_business/`, `fds/_icp/`, `fds/_ledger.md`). Nothing leaves your machine except the web requests above and the model calls Claude Code already makes.
+- **No MCP servers, no package installs, no launchers, no telemetry.** The optional connector maps in `skills/forward-deployed-selling/connectors/` describe how to read a source you have connected yourself; they do not connect anything.
+
 ## What is measured
 
-The plugin's eval suite (eight cases, seven scored at two runs each, November 2026) scores Claude with the plugin at 0.96 on the behaviors it enforces and the same model without it at 0.17; one case, refusing to relabel an estimate as fact, scores 1.0 either way. Performance figures inside the doctrine (response rates, cycle compression, artifact effort) carry `[design target]` until the ledger holds thirty records for that claim; `KNOWN_ISSUES.md` lists each one.
+The plugin's eval suite (ten cases; seven scored at two runs each on November 3, 2026, before the two private-account cases were added) scores Claude with the plugin at 0.96 on the behaviors it enforces and the same model without it at 0.17; one case, refusing to relabel an estimate as fact, scores 1.0 either way. Performance figures inside the doctrine (response rates, cycle compression, artifact effort) carry `[design target]` until the ledger holds thirty records for that claim; `KNOWN_ISSUES.md` lists each one.
 
 ## About
 

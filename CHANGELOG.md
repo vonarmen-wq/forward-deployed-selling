@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.2 — 2026-11-30
+
+### Changed
+- README: a section listing everything the plugin runs, reads and sends, as the plugin directory's security scan asks; eval count corrected to ten.
+
 ## 0.7.1 — 2026-11-24
 
 ### Added
