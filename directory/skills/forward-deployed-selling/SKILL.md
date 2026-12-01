@@ -1,7 +1,6 @@
 ---
 name: forward-deployed-selling
 description: The sales method for the AI era: research, thesis, scoring and coaching for enterprise accounts, with every figure sourced or labelled. Use this skill whenever the work touches an account, prospect, deal, pipeline, outreach, stakeholder, sales coaching, or any decision that affects revenue — even if the user does not say "sales": account research, exec briefs, call prep, business cases, value propositions, deal reviews, forecasting, disqualification, and cross-functional pulls into a deal all qualify. Also use it when the user types any /fds command.
-allowed-tools: [WebSearch, WebFetch, Read, Write]
 ---
 
 # Forward Deployed Selling
