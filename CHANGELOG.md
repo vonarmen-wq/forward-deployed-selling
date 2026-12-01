@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.9 — 2026-12-01
+
+### Changed
+- `plugin.json`: `author.email` and `termsOfServiceUrl` for the directory listing.
+
 ## 0.7.8 — 2026-12-01
 
 ### Fixed
