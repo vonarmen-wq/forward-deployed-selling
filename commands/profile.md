@@ -1,6 +1,6 @@
 ---
-description: Build a stakeholder profile for a named person at an account: U/B/S/E function, Incentive/Constraint grid, approach.
-argument-hint: <name, title> at <account>
+description: "Build a stakeholder profile for a named person at an account: U/B/S/E function, Incentive/Constraint grid, approach."
+argument-hint: "<name, title> at <account>"
 allowed-tools: [Read, Write, WebSearch, WebFetch, Agent]
 ---
 

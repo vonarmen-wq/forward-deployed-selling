@@ -1,6 +1,6 @@
 ---
 name: account-researcher
-description: Runs the Forward Deployed Selling Data Acquisition Protocol for one account and returns an Evidence Table where every KNOWN row carries the URL it was read from. Use for any account thesis, profile, or signal diff. Never writes prose or conclusions.
+description: "Runs the Forward Deployed Selling Data Acquisition Protocol for one account and returns an Evidence Table where every KNOWN row carries the URL it was read from. Use for any account thesis, profile, or signal diff. Never writes prose or conclusions."
 tools: [WebSearch, WebFetch, Read, Write]
 model: inherit
 memory: project

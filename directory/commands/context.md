@@ -1,6 +1,6 @@
 ---
-description: Assemble what is known about an account from memory, your connected systems and the public web into one labeled Context Stack; or, with --business, record what you sell once so every other command stops asking.
-argument-hint: <account> | --business <product>
+description: "Assemble what is known about an account from memory, your connected systems and the public web into one labeled Context Stack; or, with --business, record what you sell once so every other command stops asking."
+argument-hint: "<account> | --business <product>"
 ---
 
 Run the Forward Deployed Selling context step for: $ARGUMENTS

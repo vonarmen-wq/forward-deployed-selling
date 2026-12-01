@@ -1,6 +1,6 @@
 ---
-description: Convert a thesis into a stakeholder-specific Value Proposition (Cost of Inaction + Value of Action), FUD-tested. A Familiarity-class artifact; a pilot or business-case variant needs Familiarity 3.
-argument-hint: <stakeholder> at <account>
+description: "Convert a thesis into a stakeholder-specific Value Proposition (Cost of Inaction + Value of Action), FUD-tested. A Familiarity-class artifact; a pilot or business-case variant needs Familiarity 3."
+argument-hint: "<stakeholder> at <account>"
 ---
 
 Run the Forward Deployed Selling `frame` protocol for: $ARGUMENTS

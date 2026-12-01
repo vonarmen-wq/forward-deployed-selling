@@ -1,6 +1,6 @@
 ---
-description: Decide whether to pull engineering, product, customer success or finance into a deal, and produce the mobilization request.
-argument-hint: <account>
+description: "Decide whether to pull engineering, product, customer success or finance into a deal, and produce the mobilization request."
+argument-hint: "<account>"
 ---
 
 Run the Forward Deployed Selling `converge` protocol for: $ARGUMENTS

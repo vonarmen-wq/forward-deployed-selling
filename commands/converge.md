@@ -1,6 +1,6 @@
 ---
-description: Decide whether to pull engineering, product, customer success or finance into a deal, and produce the mobilization request.
-argument-hint: <account>
+description: "Decide whether to pull engineering, product, customer success or finance into a deal, and produce the mobilization request."
+argument-hint: "<account>"
 allowed-tools: [Read, Write, WebSearch, WebFetch, Agent]
 ---
 
