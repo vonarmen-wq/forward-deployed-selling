@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.5 — 2026-12-01
+
+### Added
+- `directory/`: the build submitted to the Claude plugin directory. The portal's validation refused command hooks, shell scripts and tool grants beyond Read/Grep/Glob/LS from an organization that is not Verified, so this build drops the two hooks, the scripts, every `allowed-tools` and `tools` grant and the agents' `memory` key, and keeps everything else identical. `scripts/sync-directory.py` regenerates it from the full plugin.
+
 ## 0.7.4 — 2026-12-01
 
 ### Changed

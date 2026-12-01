@@ -72,6 +72,10 @@ Project memory is per repository, so a team that installs this way also shares o
 
 **Your own agents:** import [`skills/forward-deployed-selling/schemas/`](skills/forward-deployed-selling/schemas/) for typed inputs and outputs, and `agents/method-reviewer.md` as a reusable grader. The protocols are plain markdown.
 
+## Two builds
+
+The marketplace build (this folder) carries the two enforcement hooks and pre-granted tools. The `directory/` folder is the build listed in the Claude plugin directory: the same method, commands and agents, without hooks, scripts or tool grants, because the directory accepts those only from Verified organizations. `scripts/sync-directory.py` regenerates it; never edit `directory/` by hand.
+
 ## What this plugin runs, reads and sends
 
 Everything the plugin executes is readable source in this repository.
