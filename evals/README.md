@@ -8,7 +8,7 @@ claude plugin eval . --trust-plugin --runs 2 -j 3 \
   --no-publish --json evals/results/run.json
 ```
 
-The `--allow-tools` grant is required: the harness runs in don't-ask mode, and without `Skill` and `Read` the plugin cannot load its own protocols. The default ablation adds a no-plugin baseline arm so each case reports the delta the doctrine makes.
+The `--allow-tools` grant is required: the harness runs in don't-ask mode, and without `Skill` and `Read` the plugin cannot load its own protocols. The default ablation adds a no-plugin baseline arm so each case reports the delta the method makes.
 
 ## Cases
 

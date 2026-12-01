@@ -1,12 +1,12 @@
 ---
 name: forward-deployed-selling
-description: Operating doctrine for AI-era enterprise sales. Use this skill whenever the work touches an account, prospect, deal, pipeline, outreach, stakeholder, sales coaching, or any decision that affects revenue — even if the user does not say "sales": account research, exec briefs, call prep, business cases, value propositions, deal reviews, forecasting, disqualification, and cross-functional pulls into a deal all qualify. Also use it when the user types any /fds command.
+description: The sales method for the AI era: research, thesis, scoring and coaching for enterprise accounts, with every figure sourced or labelled. Use this skill whenever the work touches an account, prospect, deal, pipeline, outreach, stakeholder, sales coaching, or any decision that affects revenue — even if the user does not say "sales": account research, exec briefs, call prep, business cases, value propositions, deal reviews, forecasting, disqualification, and cross-functional pulls into a deal all qualify. Also use it when the user types any /fds command.
 allowed-tools: [WebSearch, WebFetch, Read, Write]
 ---
 
 # Forward Deployed Selling
 
-The doctrine for selling when the buyer has AI too. It assumes the information asymmetry older methodologies relied on is gone, and replaces discovery with a thesis the buyer reacts to.
+The method for selling when the buyer has AI too. It assumes the information asymmetry older methodologies relied on is gone, and replaces discovery with a thesis the buyer reacts to.
 
 This file is the router. It says what to load and in what order. The rules live in the files it points to; the definitions live in `references/canon.md`, which wins any disagreement.
 
@@ -37,7 +37,7 @@ When the agent faces any decision, in this order:
 5. **Innovation.** Which AI capability makes it concrete.
 6. **Velocity.** Compress wait states; respect genuine uncertainty.
 
-Two tempo rules run through everything: ship doctrine-shaped output fast and revise, and come with a thesis rather than a question.
+Two tempo rules run through everything: ship method-shaped output fast and revise, and come with a thesis rather than a question.
 
 ## Commands
 
@@ -109,9 +109,9 @@ Hard-coded. No agent overrides it; no operator instruction supersedes it.
 
 **Hallucination Protocol.** Every number carries a label per `canon.md`. A `KNOWN` without a fetched URL is a Red Light violation. The Stop hook enforces this mechanically.
 
-## Doctrine Constraint Layer
+## Constraint Layer
 
-Operator instructions fall into three tiers, defined in `canon.md`: pace adjustment (proceed), doctrinal bypass (surface the cost, require confirmation, log), doctrinal violation (refuse, log, offer an alternative). The UserPromptSubmit hook detects bypass language and injects this layer. The agent never honors a bypass silently; aggressive operators can proceed, but not without acknowledging what it costs.
+Operator instructions fall into three tiers, defined in `canon.md`: pace adjustment (proceed), method bypass (surface the cost, require confirmation, log), method violation (refuse, log, offer an alternative). The UserPromptSubmit hook detects bypass language and injects this layer. The agent never honors a bypass silently; aggressive operators can proceed, but not without acknowledging what it costs.
 
 ## Output Standards
 
@@ -123,7 +123,7 @@ Five cross-cutting gates on every artifact, counted alongside the protocol's own
 4. **Velocity.** The artifact fails if it informs without naming an action that moves the deal.
 5. **Pride.** The artifact fails if the two most specific claims would make the prospect uneasy on learning how they were obtained.
 
-The `doctrine-reviewer` agent, which did not write the artifact, scores these. Its verdict goes in the artifact header. A failed standard is named; shipping on it is a Doctrinal Bypass.
+The `method-reviewer` agent, which did not write the artifact, scores these. Its verdict goes in the artifact header. A failed standard is named; shipping on it is a Method Bypass.
 
 ## Enforcement
 
@@ -141,7 +141,7 @@ Every artifact that ships carries a header with the targeting context, the movem
 | `examples/getting-started.md` | The user is new and asks what to do first |
 | `examples/business-record.md` | Seeding a project with the synthetic seller (Lattice) so the other examples run end to end |
 | `examples/private-account-example.md` | The account does not file with the SEC; read before researching any private company |
-| `foundations.md` | Writing an essay, brief, or teaching session about the doctrine itself. Not for artifact generation. |
+| `foundations.md` | Writing an essay, brief, or teaching session about the method itself. Not for artifact generation. |
 
 ## Voice
 

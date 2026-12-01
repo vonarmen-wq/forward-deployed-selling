@@ -1,8 +1,8 @@
 {
   "name": "fds",
   "displayName": "Forward Deployed Selling",
-  "description": "Operating doctrine for AI-era enterprise sales. Thirteen /fds commands, four agents (context, research, scoring, review), two hooks, typed records, evals, and a private-company evidence ladder. Use when an agent works on accounts, deals, outreach, coaching, or pipeline.",
-  "version": "0.7.2",
+  "description": "Sell more, faster, without leaving Claude. Thirteen /fds commands research an account from what it publishes, write the thesis, score the deal and coach the next step. Every figure carries its source or method, and a hook blocks the rest. Use when work touches accounts, deals, outreach, coaching or pipeline.",
+  "version": "0.7.3",
   "author": {
     "name": "Angel Armendariz (Caerus Capital Group, LLC)",
     "url": "https://forwarddeployedselling.com"

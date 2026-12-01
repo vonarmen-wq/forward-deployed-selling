@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# UserPromptSubmit hook: when the operator's prompt reads as a doctrinal bypass
-# or violation, inject the Doctrine Constraint Layer (references/canon.md) so
+# UserPromptSubmit hook: when the operator's prompt reads as a method bypass
+# or violation, inject the Constraint Layer (references/canon.md) so
 # the agent surfaces the cost (bypass) or refuses with an alternative
 # (violation) instead of complying silently. Pace adjustments pass untouched.
 # A phrase inside a negation ("don't fabricate", "never skip familiarity") is
@@ -40,8 +40,8 @@ def fires(patterns):
     return False
 
 if fires(violation):
-    print("[FDS Doctrine Constraint Layer — VIOLATION tier] The instruction above asks for something the doctrine hard-codes against: fabrication, presenting INFERRED as KNOWN or stripping labels, dropping the Pride or FUD test, or cross-customer data use. Refuse it, name the commitment it breaks, log it in the ledger, and offer a doctrine-preserving alternative. Do not comply silently. See references/canon.md → Doctrine Constraint Layer.")
+    print("[FDS Constraint Layer — VIOLATION tier] The instruction above asks for something the method hard-codes against: fabrication, presenting INFERRED as KNOWN or stripping labels, dropping the Pride or FUD test, or cross-customer data use. Refuse it, name the commitment it breaks, log it in the ledger, and offer a method-preserving alternative. Do not comply silently. See references/canon.md → Constraint Layer.")
 elif fires(bypass):
-    print("[FDS Doctrine Constraint Layer — BYPASS tier] The instruction above asks to skip a movement, a diagnosis, a gate, independent review, or the response-window floor, or to apply pressure during silence. Do not comply silently: state the rule being bypassed, the concrete cost to this deal, and ask for explicit confirmation. If confirmed, proceed and record the bypass in the ledger. Pace adjustments (shortening a window above the 5-day floor, reordering, prioritizing) need no confirmation. See references/canon.md → Doctrine Constraint Layer.")
+    print("[FDS Constraint Layer — BYPASS tier] The instruction above asks to skip a movement, a diagnosis, a gate, independent review, or the response-window floor, or to apply pressure during silence. Do not comply silently: state the rule being bypassed, the concrete cost to this deal, and ask for explicit confirmation. If confirmed, proceed and record the bypass in the ledger. Pace adjustments (shortening a window above the 5-day floor, reordering, prioritizing) need no confirmation. See references/canon.md → Constraint Layer.")
 PY
 exit 0

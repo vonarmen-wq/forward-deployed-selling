@@ -95,7 +95,7 @@ The journal feeds trigger-threshold refinement across deals and the recognition 
 - **Over-rotation.** 3 or more triggers fired on one deal in the trailing 30 days: the agent surfaces the pattern proactively (guardrail, not gate).
 - **Empty handoff.** A contributor introduced without context; prevented by the request template.
 - **Credit dispute.** Attribution rules must exist organizationally; the journal is the audit trail.
-- **Mandate without support.** "Revenue is everyone's job" without incentive or recognition change: the agent flags, per the Doctrine Constraint Layer, operator instructions to mobilize outside the triggers above.
+- **Mandate without support.** "Revenue is everyone's job" without incentive or recognition change: the agent flags, per the Constraint Layer, operator instructions to mobilize outside the triggers above.
 - **One-way street.** Caught by the bidirectionality check.
 
 ## Gate
@@ -103,6 +103,6 @@ The journal feeds trigger-threshold refinement across deals and the recognition 
 1. **Bidirectionality.** The request records what the seller has contributed or will contribute back to the function's domain (product intelligence, customer-success outcomes, engineering priorities). An extraction-only request fails and must carry a reciprocity action.
 2. **Pride Test.** The contributor, reading the request, recognizes serious deal execution that respects their expertise, not a generic ask. The request names the trigger, the observable signal, the function per the map, and a bounded deliverable with time and timing.
 
-Pass: both checks. Operator instructions to mobilize outside the doctrine's triggers are a Doctrinal Bypass requiring confirmation.
+Pass: both checks. Operator instructions to mobilize outside the method's triggers are a Method Bypass requiring confirmation.
 
-Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Doctrinal Bypass.
+Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Method Bypass.

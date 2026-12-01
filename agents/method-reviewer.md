@@ -1,5 +1,5 @@
 ---
-name: doctrine-reviewer
+name: method-reviewer
 description: Independent reviewer for any Forward Deployed Selling artifact. Did not write the artifact. Scores it against the protocol's gate, the five Output Standards, the Pride Test, and the label rules in canon.md; returns pass/fail per check with the failing text quoted. Use before any artifact ships to a seller or prospect.
 tools: [Read, WebFetch]
 model: inherit

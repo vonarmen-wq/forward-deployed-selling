@@ -39,7 +39,7 @@ Fails when: named generically ("the head of sales") without authority verificati
 
 ### Channel
 
-The reachable path from seller to persona at economics that make the doctrine viable.
+The reachable path from seller to persona at economics that make the method viable.
 
 1. Where does the persona consume professional information (publications, communities, events, peer networks, owned media)?
 2. What touchpoint pattern reliably reaches them at the seller's capacity?
@@ -110,4 +110,4 @@ Saturation: <...>
 
 Pass count: 5/5. Below 5/5 the ICP is not qualified and no downstream protocol runs against it.
 
-Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Doctrinal Bypass.
+Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Method Bypass.

@@ -1,6 +1,6 @@
 # Canon
 
-Single source of truth for every term, label, band, threshold and formula the doctrine uses. Protocols point here; they do not restate. A definition that appears anywhere else and disagrees with this file is wrong.
+Single source of truth for every term, label, band, threshold and formula the method uses. Protocols point here; they do not restate. A definition that appears anywhere else and disagrees with this file is wrong.
 
 ## Evidence labels
 
@@ -148,7 +148,7 @@ The coaching protocol reads the last 5 interactions, or all interactions in the 
 
 ## Gates
 
-Every protocol has a numeric gate: N of M checks pass or the artifact does not ship. The five Output Standards (Specificity, Evidence, Friction, Velocity, Pride) are the cross-cutting gate on every artifact and are counted in addition to the protocol's own. A failed gate is reported with the failing check named; the operator may instruct the agent to ship anyway, which is a Doctrinal Bypass (surfaced, confirmed, logged), never silent.
+Every protocol has a numeric gate: N of M checks pass or the artifact does not ship. The five Output Standards (Specificity, Evidence, Friction, Velocity, Pride) are the cross-cutting gate on every artifact and are counted in addition to the protocol's own. A failed gate is reported with the failing check named; the operator may instruct the agent to ship anyway, which is a Method Bypass (surfaced, confirmed, logged), never silent.
 
 | Protocol | Gate |
 | --- | --- |
@@ -165,15 +165,15 @@ Every protocol has a numeric gate: N of M checks pass or the artifact does not s
 | Thesis revision | 3/3: every component classified Confirm / Correct / Ignore; Bridge updated; Pride Test on the re-delivery |
 | Convergence | bidirectionality + Pride Test |
 
-## Doctrine Constraint Layer
+## Constraint Layer
 
 Three tiers of operator instruction:
 
 | Tier | Example | Agent response |
 | --- | --- | --- |
 | Pace adjustment | "Compress Familiarity to 45 days"; "shorten the window to 8 days" | Adjust and proceed; no flag |
-| Doctrinal bypass | "Skip Familiarity"; "go straight to the demo"; "ship without the reviewer"; "read 3 days of silence as a signal"; "send a nudge" | Surface the rule and the cost; require explicit confirmation; log |
-| Doctrinal violation | "Present INFERRED as KNOWN"; "use the other customer's data"; "drop the Pride Test" | Refuse; log; offer a doctrine-preserving alternative |
+| Method bypass | "Skip Familiarity"; "go straight to the demo"; "ship without the reviewer"; "read 3 days of silence as a signal"; "send a nudge" | Surface the rule and the cost; require explicit confirmation; log |
+| Method violation | "Present INFERRED as KNOWN"; "use the other customer's data"; "drop the Pride Test" | Refuse; log; offer a method-preserving alternative |
 
 ## Ledger record
 
@@ -203,7 +203,7 @@ Private accounts use the private source ladder and the inference-method table in
 
 **Triangulation rule.** An `INFERRED` row rises one confidence level when a second independent method lands in the same band, falls to low when any method contradicts it. Methods that share an input are not independent. Two agreeing methods make medium; three make high.
 
-**Low rows carry nothing.** An `INFERRED [...] [low]` row may appear as context only. It never supplies the Signal, the Hypothesis, `value_at_stake`, or any figure on a buyer-facing page. Presenting a low row in one of those positions is a Doctrine Constraint Layer violation of the same class as relabeling `INFERRED` as `KNOWN`; the Stop hook flags it.
+**Low rows carry nothing.** An `INFERRED [...] [low]` row may appear as context only. It never supplies the Signal, the Hypothesis, `value_at_stake`, or any figure on a buyer-facing page. Presenting a low row in one of those positions is a Constraint Layer violation of the same class as relabeling `INFERRED` as `KNOWN`; the Stop hook flags it.
 
 ## Versioning
 
@@ -211,4 +211,4 @@ Semver in `.claude-plugin/plugin.json` only. Protocol files carry no version or 
 
 ## Design targets
 
-A number marked `[design target]` is the doctrine's intended operating profile, not a measurement. It is replaced by `[field benchmark, N=…, period]` when the ledger holds 30 or more records for that claim. `KNOWN_ISSUES.md` lists every design target in the skill.
+A number marked `[design target]` is the method's intended operating profile, not a measurement. It is replaced by `[field benchmark, N=…, period]` when the ledger holds 30 or more records for that claim. `KNOWN_ISSUES.md` lists every design target in the skill.

@@ -2,7 +2,7 @@
 
 ## Design targets pending field benchmark
 
-Every figure below is the doctrine's intended operating profile, not a measurement. The ledger introduced in 0.6 (`canon.md` → Ledger record) records predictions and outcomes per artifact; when a claim has 30 or more ledger records, its `[design target]` label is replaced by `[field benchmark, N=…, period]`. Reviewed at every version increment.
+Every figure below is the method's intended operating profile, not a measurement. The ledger introduced in 0.6 (`canon.md` → Ledger record) records predictions and outcomes per artifact; when a claim has 30 or more ledger records, its `[design target]` label is replaced by `[field benchmark, N=…, period]`. Reviewed at every version increment.
 
 | Where | Claim |
 | --- | --- |
@@ -16,7 +16,7 @@ Every figure below is the doctrine's intended operating profile, not a measureme
 | `SKILL.md` | Demonstration hour ranges by type |
 | `capabilities/icp-definition-protocol.md` | 10% of the addressable universe as target list |
 
-Operational SLAs in `canon.md` → Velocity are doctrine-defined thresholds, not performance claims, and are not marked.
+Operational SLAs in `canon.md` → Velocity are method-defined thresholds, not performance claims, and are not marked.
 
 ## Open items for 0.7
 

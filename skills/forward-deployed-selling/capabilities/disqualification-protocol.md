@@ -9,7 +9,7 @@ gate: 3/3; Honesty Mandate
 
 Prerequisites: Deal Record (stakeholders by function, artifacts shipped and their reception, competitive alternatives) and Score Card. The Thesis, Stakeholder Profiles and any Coaching Artifact are read when present and cited by name; their absence is surfaced, not substituted.
 
-The Honesty Mandate says: when value demonstration reveals the prospect is not a fit, the machine says so. This protocol codifies the how. Disqualification is a first-class output, a written artifact addressed to the prospect that names the misfit specifically and recommends what would serve them, because doctrine that says hard things to prospects is the doctrine prospects trust. (Why: `foundations-appendix.md`.)
+The Honesty Mandate says: when value demonstration reveals the prospect is not a fit, the machine says so. This protocol codifies the how. Disqualification is a first-class output, a written artifact addressed to the prospect that names the misfit specifically and recommends what would serve them, because method that says hard things to prospects is the method prospects trust. (Why: `foundations-appendix.md`.)
 
 Do not run when the problem is execution rather than fit (run `coaching-protocol.md` first), when the account is at Awareness or Familiarity sub-score 0–1 (too little information), or when the seller wants out because the deal is hard. Disqualification is a structural call, not workload management.
 
@@ -85,6 +85,6 @@ The cost of a wrong disqualification (lost legitimate deal plus damaged relation
 2. **Better-fit naming.** Where a better alternative exists, it is named. The one exception, that no good solution exists, is stated explicitly.
 3. **Pride Test.** The prospect, shown every signal, conclusion and recommendation, recognizes work that is honest, respectful and useful. Failure here is worse than on a value proposition, because disqualification commits to no upside; only the work's integrity justifies delivery.
 
-Pass count: 3/3, under the Honesty Mandate. Every claim is labeled per canon.md; the trigger that fired is named in the header; operator instructions to soften the reasoning are surfaced per the Doctrine Constraint Layer. A failed check is surfaced to the seller before delivery.
+Pass count: 3/3, under the Honesty Mandate. Every claim is labeled per canon.md; the trigger that fired is named in the header; operator instructions to soften the reasoning are surfaced per the Constraint Layer. A failed check is surfaced to the seller before delivery.
 
-Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Doctrinal Bypass.
+Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Method Bypass.
