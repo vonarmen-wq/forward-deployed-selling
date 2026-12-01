@@ -1,6 +1,6 @@
 ---
-description: Coach a seller on a live deal: three-axis diagnosis, five-section artifact, no prospect-facing content.
-argument-hint: <account> [what you want to achieve]
+description: "Coach a seller on a live deal: three-axis diagnosis, five-section artifact, no prospect-facing content."
+argument-hint: "<account> [what you want to achieve]"
 ---
 
 Run the Forward Deployed Selling `coach` protocol for: $ARGUMENTS

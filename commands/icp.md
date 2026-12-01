@@ -1,6 +1,6 @@
 ---
-description: Qualify an Ideal Customer Profile (Market x Persona x Channel) for a product. Run first; every other /fds command needs its ICP Record.
-argument-hint: <product or service description>
+description: "Qualify an Ideal Customer Profile (Market x Persona x Channel) for a product. Run first; every other /fds command needs its ICP Record."
+argument-hint: "<product or service description>"
 allowed-tools: [Read, Write, WebSearch, WebFetch]
 ---
 

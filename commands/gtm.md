@@ -1,6 +1,6 @@
 ---
-description: Derive a go-to-market strategy (motion, channel, messaging anchor, artifacts, qualification criteria) from a qualified ICP.
-argument-hint: [icp name]
+description: "Derive a go-to-market strategy (motion, channel, messaging anchor, artifacts, qualification criteria) from a qualified ICP."
+argument-hint: "[icp name]"
 allowed-tools: [Read, Write, WebSearch, WebFetch, Agent]
 ---
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.8 — 2026-12-01
+
+### Fixed
+- Frontmatter `description` and `argument-hint` values are double-quoted in every command, agent and the skill, per the directory's YAML note.
+
 ## 0.7.7 — 2026-12-01
 
 ### Fixed

@@ -1,6 +1,6 @@
 ---
-description: Analyze a deal's velocity: phase benchmarks, wait states with owners, compression plan, and the when-not-to-accelerate verdict.
-argument-hint: <account>
+description: "Analyze a deal's velocity: phase benchmarks, wait states with owners, compression plan, and the when-not-to-accelerate verdict."
+argument-hint: "<account>"
 ---
 
 Run the Forward Deployed Selling `velocity` protocol for: $ARGUMENTS

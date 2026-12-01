@@ -1,6 +1,6 @@
 ---
-description: Generate a sourced account thesis and one-page value provocation for a named account. Research runs in a forked subagent; every number is labeled; an independent reviewer grades it before it ships.
-argument-hint: <account> [stakeholder]
+description: "Generate a sourced account thesis and one-page value provocation for a named account. Research runs in a forked subagent; every number is labeled; an independent reviewer grades it before it ships."
+argument-hint: "<account> [stakeholder]"
 ---
 
 Run the Forward Deployed Selling thesis protocol for: $ARGUMENTS

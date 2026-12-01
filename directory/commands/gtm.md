@@ -1,6 +1,6 @@
 ---
-description: Derive a go-to-market strategy (motion, channel, messaging anchor, artifacts, qualification criteria) from a qualified ICP.
-argument-hint: [icp name]
+description: "Derive a go-to-market strategy (motion, channel, messaging anchor, artifacts, qualification criteria) from a qualified ICP."
+argument-hint: "[icp name]"
 ---
 
 Run the Forward Deployed Selling `gtm` protocol for: $ARGUMENTS

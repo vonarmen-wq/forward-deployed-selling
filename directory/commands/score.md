@@ -1,6 +1,6 @@
 ---
-description: Score one opportunity or a whole pipeline: Movement, FDRI, Velocity, composite, tier, with the Movement Floor and missing-data rule applied by a computation-only agent.
-argument-hint: <account | "pipeline">
+description: "Score one opportunity or a whole pipeline: Movement, FDRI, Velocity, composite, tier, with the Movement Floor and missing-data rule applied by a computation-only agent."
+argument-hint: "<account | \"pipeline\">"
 ---
 
 Run the Forward Deployed Selling scoring protocol for: $ARGUMENTS

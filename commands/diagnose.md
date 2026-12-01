@@ -1,6 +1,6 @@
 ---
-description: Diagnose where an account sits in the buyer's journey (Aware / Familiar / Value) with cited signals and 0-3 sub-scores.
-argument-hint: <account>
+description: "Diagnose where an account sits in the buyer's journey (Aware / Familiar / Value) with cited signals and 0-3 sub-scores."
+argument-hint: "<account>"
 allowed-tools: [Read, Write, WebSearch, WebFetch, Agent]
 ---
 

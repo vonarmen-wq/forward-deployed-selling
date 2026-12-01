@@ -1,6 +1,6 @@
 ---
 name: account-context
-description: Assembles the Forward Deployed Selling Context Stack for one account from project memory, the seller's connected systems (CRM, mail, calendar, files) and the public web, with every row labeled by source. Runs before any account-level command. Reads only; never writes to a connector.
+description: "Assembles the Forward Deployed Selling Context Stack for one account from project memory, the seller's connected systems (CRM, mail, calendar, files) and the public web, with every row labeled by source. Runs before any account-level command. Reads only; never writes to a connector."
 model: inherit
 ---
 

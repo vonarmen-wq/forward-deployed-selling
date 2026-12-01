@@ -1,6 +1,6 @@
 ---
 name: scorer
-description: Computes Forward Deployed Selling scores (Movement, FDRI, Velocity, composite, tier, Movement Floor) from a Deal Record and Movement Diagnosis using the formulas in canon.md. Pure computation; returns numbers with arithmetic shown. Use for /fds:score and any pipeline review.
+description: "Computes Forward Deployed Selling scores (Movement, FDRI, Velocity, composite, tier, Movement Floor) from a Deal Record and Movement Diagnosis using the formulas in canon.md. Pure computation; returns numbers with arithmetic shown. Use for /fds:score and any pipeline review."
 tools: [Read]
 model: haiku
 ---

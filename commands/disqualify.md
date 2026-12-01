@@ -1,6 +1,6 @@
 ---
-description: Decide whether to disqualify a deal on fit (not execution) grounds and draft the honest prospect-addressed note.
-argument-hint: <account>
+description: "Decide whether to disqualify a deal on fit (not execution) grounds and draft the honest prospect-addressed note."
+argument-hint: "<account>"
 allowed-tools: [Read, Write, WebSearch, WebFetch, Agent]
 ---
 

@@ -1,6 +1,6 @@
 ---
-description: Analyze a deal's velocity: phase benchmarks, wait states with owners, compression plan, and the when-not-to-accelerate verdict.
-argument-hint: <account>
+description: "Analyze a deal's velocity: phase benchmarks, wait states with owners, compression plan, and the when-not-to-accelerate verdict."
+argument-hint: "<account>"
 allowed-tools: [Read, Write, WebSearch, WebFetch, Agent]
 ---
 

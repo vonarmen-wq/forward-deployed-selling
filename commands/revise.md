@@ -1,6 +1,6 @@
 ---
-description: Revise a delivered thesis after a prospect response, or after silence past its computed window. Runs a signal diff first; silence never triggers a nudge.
-argument-hint: <account> [paste the response, or "silence"]
+description: "Revise a delivered thesis after a prospect response, or after silence past its computed window. Runs a signal diff first; silence never triggers a nudge."
+argument-hint: "<account> [paste the response, or \"silence\"]"
 allowed-tools: [Read, Write, WebSearch, WebFetch, Agent]
 ---
 
