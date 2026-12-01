@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.4 — 2026-12-01
+
+### Changed
+- Plugin and marketplace description rewritten in plain terms: sales execution, target customers, product positioning, sales strategy, closing.
+
 ## 0.7.3 — 2026-11-30
 
 ### Changed
