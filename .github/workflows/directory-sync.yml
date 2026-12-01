@@ -1,0 +1,14 @@
+name: directory build is in sync
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate directory/ and fail on drift
+        run: |
+          python3 scripts/sync-directory.py
+          git diff --exit-code -- directory/ || { echo "directory/ is stale: run scripts/sync-directory.py and commit"; exit 1; }

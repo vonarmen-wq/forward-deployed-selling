@@ -42,15 +42,17 @@ s = s.replace(
     "The UserPromptSubmit hook detects bypass language and injects this layer.",
     "In the marketplace install a UserPromptSubmit hook injects this layer; in this directory install there are no hooks, so apply the three tiers yourself on every operator instruction.",
 )
+s = strip_frontmatter_keys(s, {"allowed-tools", "allowedTools"})
 skill.write_text(s)
+for f in (OUT / "skills").rglob("*.md"):
+    f.write_text(strip_frontmatter_keys(f.read_text(), {"allowed-tools", "allowedTools", "tools", "memory"}))
 
 for folder, keys in (("commands", {"allowed-tools", "allowedTools"}), ("agents", {"tools", "memory"})):
     (OUT / folder).mkdir()
     for f in sorted((ROOT / folder).glob("*.md")):
         (OUT / folder / f.name).write_text(strip_frontmatter_keys(f.read_text(), keys))
 
-for name in ("LICENSE", "NOTICE"):
-    shutil.copy(ROOT / name, OUT / name)
+shutil.copy(ROOT / "LICENSE", OUT / "LICENSE")
 
 readme = (ROOT / "README.md").read_text()
 readme = readme.replace(
@@ -58,5 +60,21 @@ readme = readme.replace(
     "## This is the directory build\n\nThis folder is the build listed in the Claude plugin directory. It is the full method, commands and agents, without the two enforcement hooks and without pre-granted tools: the directory accepts command hooks and tool grants only from Verified organizations. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands rather than enforced by a Stop hook. For the build with hooks, install from the marketplace: `/plugin marketplace add vonarmen-wq/forward-deployed-selling` then `/plugin install fds@fds`.\n\n## What this plugin runs, reads and sends",
 )
 readme = re.sub(r"- \*\*Two hooks\*\*.*?\n", "- **No hooks and no scripts** in this build; the marketplace build adds two shell hooks, described in the repository README.\n", readme, flags=re.S)
+readme += "\n## Notice\n\n" + (ROOT / "NOTICE").read_text().strip() + "\n"
 (OUT / "README.md").write_text(readme)
+# Guard: nothing the directory refuses may remain.
+bad = []
+for f in OUT.rglob("*"):
+    if f.is_file():
+        t = f.read_bytes()
+        if t.startswith(b"#!"):
+            bad.append(f"{f}: shebang")
+        if f.suffix in (".md",) and re.search(r"^(allowed-tools|allowedTools|tools|memory):", t.decode("utf-8", "replace"), re.M):
+            bad.append(f"{f}: refused frontmatter key")
+        if f.suffix in (".sh", ".py", ".js", ".ts"):
+            bad.append(f"{f}: script")
+if (OUT / "hooks").exists():
+    bad.append("hooks/ present")
+if bad:
+    raise SystemExit("directory/ contains refused content:\n  " + "\n  ".join(bad))
 print("directory/ regenerated")

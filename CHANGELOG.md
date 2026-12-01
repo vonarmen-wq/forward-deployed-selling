@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.6 — 2026-12-01
+
+### Fixed
+- Directory build: the `allowed-tools` line in SKILL.md is stripped too; NOTICE folded into the README; the generator now refuses to produce a build that still holds a shebang, a script or a refused frontmatter key.
+- CI: `.github/workflows/directory-sync.yml` fails any push or PR whose `directory/` is stale.
+
 ## 0.7.5 — 2026-12-01
 
 ### Added

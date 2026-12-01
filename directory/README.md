@@ -72,6 +72,10 @@ Project memory is per repository, so a team that installs this way also shares o
 
 **Your own agents:** import [`skills/forward-deployed-selling/schemas/`](skills/forward-deployed-selling/schemas/) for typed inputs and outputs, and `agents/method-reviewer.md` as a reusable grader. The protocols are plain markdown.
 
+## Two builds
+
+The marketplace build (this folder) carries the two enforcement hooks and pre-granted tools. The `directory/` folder is the build listed in the Claude plugin directory: the same method, commands and agents, without hooks, scripts or tool grants, because the directory accepts those only from Verified organizations. `scripts/sync-directory.py` regenerates it; never edit `directory/` by hand.
+
 ## This is the directory build
 
 This folder is the build listed in the Claude plugin directory. It is the full method, commands and agents, without the two enforcement hooks and without pre-granted tools: the directory accepts command hooks and tool grants only from Verified organizations. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands rather than enforced by a Stop hook. For the build with hooks, install from the marketplace: `/plugin marketplace add vonarmen-wq/forward-deployed-selling` then `/plugin install fds@fds`.
@@ -94,3 +98,27 @@ The plugin's eval suite (ten cases; seven scored at two runs each on November 3,
 Angel Armendariz is a twenty-year enterprise sales practitioner and Innovation Advisor to Fortune 500 enterprises. Field work inside AWS, Saxony Partners and Endava shaped the method; this plugin makes it executable. He is the author of *Forward Deployed Selling*.
 
 Copyright 2026 Caerus Capital Group, LLC. Apache 2.0. The "Forward Deployed Selling" name and "FDS Certified" mark are held by Caerus Capital Group, LLC; see [license](https://forwarddeployedselling.com/license). Repository layout: [`ARCHITECTURE.md`](ARCHITECTURE.md). Contributing and evals: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## Notice
+
+Forward Deployed Selling™ Skill
+Copyright 2026 Caerus Capital Group, LLC
+
+This product includes the Forward Deployed Selling doctrine, a methodology
+authored by Angel Armendariz and held by Caerus Capital Group, LLC. A
+trademark application for "Forward Deployed Selling" is pending.
+
+The doctrine, the skill files in this repository, and the foundations essays
+at https://forwarddeployedselling.com are free to read, install, and cite.
+
+The "Forward Deployed Selling" name and the "FDS Certified" mark are
+protected. The skill files licensed under Apache 2.0 may be installed,
+copied, modified, and redistributed under the terms of that license. Use of
+the methodology name in commercial contexts (consulting offerings, software
+products, certification programs) requires separate licensing per the License
+page at https://forwarddeployedselling.com/license.
+
+Canonical sources:
+  Site:              https://forwarddeployedselling.com
+  License inquiries: https://forwarddeployedselling.com/license
+  Doctrine:          https://forwarddeployedselling.com/doctrine
