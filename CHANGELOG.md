@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.3 — 2026-11-30
+
+### Changed
+- "Doctrine" is gone from the plugin. The manifest, marketplace entry, README, SKILL.md, commands, agents, hooks, canon and protocols now say "method"; the Doctrine Constraint Layer is the Constraint Layer; a Doctrinal Bypass or Violation is a Method Bypass or Violation; the `doctrine-reviewer` agent is `method-reviewer`. Behavior is unchanged. The README's "Read the doctrine" link pointed at a page that no longer exists; it now points at forwarddeployedselling.com.
+- New plugin and marketplace description, 40 words, outcome first.
+
 ## 0.7.2 — 2026-11-30
 
 ### Changed

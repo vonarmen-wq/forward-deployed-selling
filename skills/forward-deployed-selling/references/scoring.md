@@ -70,7 +70,7 @@ Composite = 0.4 × (Movement/9) + 0.35 × (FDRI/3) + 0.25 × (Velocity/3)
 
 **Missing data.** A dimension without data is excluded from its mean, not zeroed. Fewer than four scored FDRI dimensions makes FDRI `INFERRED [k of 6 dimensions scored] [low]`, and the Score Card says so.
 
-**Movement Floor.** Keyed on the Familiarity sub-score: Familiarity 0–1 caps the tier at 4; Familiarity 2 caps at 3; Familiarity 3 is uncapped. The floor enforces compress-don't-skip at the math level: an organization with high FDRI and high Velocity can produce a Tier 2 composite against an account that has not earned direct outreach, and the doctrine says that account resists Value-stage action regardless of seller capability. Per canon's action-class rule, a Value action requires Familiarity 3; at Familiarity 2 the seller may deliver a thesis, a value provocation or a value proposition.
+**Movement Floor.** Keyed on the Familiarity sub-score: Familiarity 0–1 caps the tier at 4; Familiarity 2 caps at 3; Familiarity 3 is uncapped. The floor enforces compress-don't-skip at the math level: an organization with high FDRI and high Velocity can produce a Tier 2 composite against an account that has not earned direct outreach, and the method says that account resists Value-stage action regardless of seller capability. Per canon's action-class rule, a Value action requires Familiarity 3; at Familiarity 2 the seller may deliver a thesis, a value provocation or a value proposition.
 
 ### Worked example
 

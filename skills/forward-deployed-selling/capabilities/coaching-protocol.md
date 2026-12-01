@@ -88,7 +88,7 @@ Deal Record: <ref, as_of> · Score Card: <ref, as_of> · Interactions read: <cou
 One paragraph naming the structural failure bluntly, e.g. "Wait-state collapse: the Sponsor has gone dark, and the seller is in a passive outreach loop with zero leverage." Structural, not tactical.
 
 ### 2. Diagnosis
-Movement <score/3>: observed signals · inferred failure mode · doctrinal rule violated · labels on every number
+Movement <score/3>: observed signals · inferred failure mode · method rule violated · labels on every number
 Stakeholder <score/3>: ...
 Velocity <score/3>: ...
 Anchor axis: <lowest sub-score, or tie-break by stated goal>
@@ -114,6 +114,6 @@ Hand-offs: unrecoverable on the stated timeline → `disqualification-protocol.m
 2. **Honesty.** If the deal is unrecoverable in the seller's stated timeframe, the artifact says so. Softened honesty produces coaching the seller learns to discount.
 3. **Pride Test.** The seller's manager, reading the artifact, recognizes work that respects the seller's intelligence and time. Condescending or generic coaching fails.
 
-Pass count: 3/3, and zero prospect-facing content. The artifact never recommends skipping a movement or bypassing the Pride Test; where the deal requires a doctrinal compromise, the artifact surfaces it per the Doctrine Constraint Layer.
+Pass count: 3/3, and zero prospect-facing content. The artifact never recommends skipping a movement or bypassing the Pride Test; where the deal requires a method compromise, the artifact surfaces it per the Constraint Layer.
 
-Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Doctrinal Bypass.
+Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Method Bypass.

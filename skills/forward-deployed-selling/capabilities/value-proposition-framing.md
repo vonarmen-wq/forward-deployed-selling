@@ -86,4 +86,4 @@ Indicators 1–6: <none fired | indicator n fired → revised>
 
 Pass count: 6/6. Below 6/6 the framing does not ship.
 
-Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Doctrinal Bypass.
+Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Method Bypass.

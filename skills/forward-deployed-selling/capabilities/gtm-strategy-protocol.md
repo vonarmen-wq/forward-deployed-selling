@@ -102,4 +102,4 @@ Minimum FDRI: <per band>
 
 Pass count: 5/5. Below 5/5, re-derive against the ICP; the gap is not in execution.
 
-Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Doctrinal Bypass.
+Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Method Bypass.

@@ -24,16 +24,16 @@ skills/forward-deployed-selling/
                                   scoring.
   examples/                       One synthetic worked example per artifact type, plus
                                   getting-started.md, which addresses the reader directly.
-  foundations.md                  The essays on why the doctrine is shaped this way. They are
+  foundations.md                  The essays on why the method is shaped this way. They are
   foundations-appendix.md         read for teaching and writing, not for artifact generation.
 
 commands/                         Thirteen /fds:* commands. Each loads canon plus one protocol,
                                   checks prerequisites, runs the gate and writes the ledger.
 agents/                           account-context (memory, connectors and web → Context Stack),
                                   account-researcher (fetch-only), scorer (compute-only),
-                                  doctrine-reviewer (grades what it did not write).
+                                  method-reviewer (grades what it did not write).
 hooks/                            A Stop hook that blocks unlabeled figures in artifacts and a
-                                  UserPromptSubmit hook that injects the Doctrine Constraint Layer.
+                                  UserPromptSubmit hook that injects the Constraint Layer.
 evals/                            One case per enforced behavior; `claude plugin eval` runs them.
 CHANGELOG.md · KNOWN_ISSUES.md · CONTRIBUTING.md · LICENSE · NOTICE
 ```
@@ -55,7 +55,7 @@ A term is defined once, in `canon.md`, and every protocol that needs it links th
 | Pride Test and Output Standards | The reviewer agent, which did not write the artifact |
 | Targeting and diagnosis before any buyer-facing output | Each command checks the schemas for the records it consumes |
 | Value actions only once Familiarity is reached | The action-class rule in canon, checked by every command |
-| Doctrine Constraint Layer | UserPromptSubmit hook |
+| Constraint Layer | UserPromptSubmit hook |
 | Private context stays private | The Interaction layer comes from connectors or the seller only; connector reads are read-only and scoped to one account |
 | Audit trail | One ledger line per artifact, in project memory |
 

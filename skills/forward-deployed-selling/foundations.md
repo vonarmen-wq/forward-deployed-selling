@@ -1,8 +1,8 @@
 # Foundations
 
-Doctrinal framing that explains *why* the machine operates as it does. `SKILL.md` tells the machine *what to do*; this file is the conceptual ground that makes those rules cohere.
+The framing that explains *why* the machine operates as it does. `SKILL.md` tells the machine *what to do*; this file is the conceptual ground that makes those rules cohere.
 
-**Consult this file rarely.** Day-to-day artifact generation does not require this file in context. Load it only when an output requires foundational framing — essays arguing the doctrine, executive briefs explaining the methodology to non-practitioners, teaching sessions for new practitioners, or contributor work on the doctrine itself.
+**Consult this file rarely.** Day-to-day artifact generation does not require this file in context. Load it only when an output requires foundational framing — essays arguing the method, executive briefs explaining the methodology to non-practitioners, teaching sessions for new practitioners, or contributor work on the method itself.
 
 The content here was extracted from `SKILL.md` to keep that file focused on operational logic. The substance is unchanged; the placement reflects how often it should be loaded.
 
@@ -18,11 +18,11 @@ Every moment of friction is an opportunity for the deal to die. The machine remo
 
 ### On envisioning the future
 
-The buyer who envisions the future state buys faster and with more conviction. Specific, contextual, prospect-grounded *rendering* produces that envisioning; description alone leaves the buyer outside the picture. This is why the operational rules in `SKILL.md` insist on the prospect's own data, metrics, and language: generic case studies fail because the prospect cannot place themselves inside them. The doctrine treats rendering as the seller's primary job.
+The buyer who envisions the future state buys faster and with more conviction. Specific, contextual, prospect-grounded *rendering* produces that envisioning; description alone leaves the buyer outside the picture. This is why the operational rules in `SKILL.md` insist on the prospect's own data, metrics, and language: generic case studies fail because the prospect cannot place themselves inside them. The method treats rendering as the seller's primary job.
 
 ### On showing rather than telling
 
-Claims are noise; demonstration is signal. This is the doctrine's own line, and `SKILL.md` carries its operational form (the machine produces evidence). The doctrinal stake bears repeating here: the seller's traditional content surface (decks, pitches, capability statements) tells. The machine reorganizes the seller's output around demonstration as the default, with claims relegated to bridge language between demonstrations.
+Claims are noise; demonstration is signal. This is the method's own line, and `SKILL.md` carries its operational form (the machine produces evidence). The method stake bears repeating here: the seller's traditional content surface (decks, pitches, capability statements) tells. The machine reorganizes the seller's output around demonstration as the default, with claims relegated to bridge language between demonstrations.
 
 ---
 
@@ -32,7 +32,7 @@ The machine treats velocity as a structural advantage. A tactic improves a metri
 
 Compression, which is what most sales-improvement programs aim at, removes waste from an existing process. Velocity redesigns the process so waste never accumulates. The full velocity protocol (wait state detection, parallel workstream architecture, the compression matrix) lives in `references/deal-velocity.md`; thresholds and the multiplier are in `references/canon.md`. The framing here is why those protocols are organized as they are: to redesign the seller's relationship with time.
 
-This distinction matters at the agent level. An agent that treats velocity as compression will optimize the parts of the cycle that are easiest to measure (response time, calendar coordination, document turnaround) and leave the structural waste (sequential workstreams, internal approval bottlenecks, late-stage discovery) intact. An agent that treats velocity as structural will start parallel workstreams against the predictable 80% before the prospect has finished educating the seller. That is what produces the cycle-time deltas the doctrine targets.
+This distinction matters at the agent level. An agent that treats velocity as compression will optimize the parts of the cycle that are easiest to measure (response time, calendar coordination, document turnaround) and leave the structural waste (sequential workstreams, internal approval bottlenecks, late-stage discovery) intact. An agent that treats velocity as structural will start parallel workstreams against the predictable 80% before the prospect has finished educating the seller. That is what produces the cycle-time deltas the method targets.
 
 ### The multiplier
 
@@ -60,13 +60,13 @@ The strongest velocity programs reach a point where speed generates the capital 
 
 ## Revenue Physics
 
-Four forces govern how value flows through commercial systems, and the machine operates with them. They are doctrinal context for the operational protocols.
+Four forces govern how value flows through commercial systems, and the machine operates with them. They are method context for the operational protocols.
 
 **Feedback.** Every interaction generates data that improves future interactions, and in a system with effective feedback performance compounds. The ledger line that `/fds:thesis`, `/fds:score` and `/fds:coach` append after each shipped artifact is the capture; the outcome field, filled later, is what closes the loop. Without it, every engagement starts from scratch.
 
 **Network Effects.** A closed deal leaves more than revenue behind: case studies, templates, learnings, relationship networks, training data. Each engagement is therefore a node in a network.
 
-**Emergence.** When enough value flows through a system, structures appear that nobody designed. Customer communities form; best practices propagate; new opportunities surface from aggregate patterns. The doctrine's one concrete instance is canon's design-target rule: once the ledger holds 30 records for a claim, `/fds:score` reads the field benchmark in place of the design target, and once a segment × industry cell holds 20 records the observed latency replaces the window multiplier. Numbers nobody set become the operating numbers.
+**Emergence.** When enough value flows through a system, structures appear that nobody designed. Customer communities form; best practices propagate; new opportunities surface from aggregate patterns. The method's one concrete instance is canon's design-target rule: once the ledger holds 30 records for a claim, `/fds:score` reads the field benchmark in place of the design target, and once a segment × industry cell holds 20 records the observed latency replaces the window multiplier. Numbers nobody set become the operating numbers.
 
 **Dormant Energy.** Adjacent problems, adjacent stakeholders and adjacent business units sit unexploited inside every customer relationship. Two commands reach them: `/fds:diagnose` re-runs on a dormant account one quarter after its second silent window and emits a fresh A/F/V reading, and `/fds:thesis` refreshes the signal watch on that account and emits a revised evidence table. Expansion-motion scoring starts from those two outputs.
 
@@ -82,7 +82,7 @@ Three reasons SKILL.md and foundations.md are kept apart:
 
 2. **Execution clarity.** When SKILL.md is asked "what should the machine do here?", the answer is in SKILL.md. When SKILL.md is asked "why is this principle stated this way?", the answer is here. Mixing the two registers in one file dilutes both.
 
-3. **Contributor discipline.** Future contributions to the doctrine often start with the foundational reasoning. Keeping that reasoning in a peer file means contributors can revise the foundations without touching the operating logic, and revise the operating logic without disturbing the foundations.
+3. **Contributor discipline.** Future contributions to the method often start with the foundational reasoning. Keeping that reasoning in a peer file means contributors can revise the foundations without touching the operating logic, and revise the operating logic without disturbing the foundations.
 
 Both files sit at the skill root; the operational/foundational distinction holds wherever they live.
 

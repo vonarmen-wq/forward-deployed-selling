@@ -1,10 +1,10 @@
 # Forward Deployed Selling
 
-**The sales doctrine your Claude can run.**
+**The sales method your Claude can run.**
 
 Forward Deployed Selling is a Claude plugin for enterprise sales in a market where the buyer has researched you, your competitors and the build-it-yourself option before your first message arrives. Thirteen commands take an account from a qualified target to a sourced thesis, a scored deal and a coaching plan, and a hook stops any figure that arrives without a source.
 
-[Install →](#install) · [Read the doctrine →](https://forwarddeployedselling.com/doctrine) · [What changed in 0.6 →](CHANGELOG.md)
+[Install →](#install) · [Read the method →](https://forwarddeployedselling.com/) · [What changed in 0.6 →](CHANGELOG.md)
 
 ![FDS in action](docs/demo.jpg)
 
@@ -38,7 +38,7 @@ Each commitment below names the mechanism that holds it, because a methodology t
 - **A reviewer agent grades the artifact it did not write**, against five Output Standards and the Pride Test: if the prospect asked how you knew that, would the answer earn respect or discomfort? The verdict goes in the artifact's header.
 - **A prompt hook reads for pressure.** Type "skip the relationship stage, quarter closes Friday" and the agent names the rule, states the cost to this deal, and asks you to confirm before proceeding. The bypass is permitted; it is logged.
 - **The response window is a formula.** A five-business-day floor scaled by deal size, industry, the reader's seniority, the channel and the calendar, capped by the next earnings call. Reaching it re-fetches the evidence; the seller sends nothing unless a row changed.
-- **A ledger records every artifact** with its prediction, and later its outcome. At twenty records per segment the window multipliers are replaced by observed latency; at thirty, each design target in the doctrine is replaced by a measured benchmark.
+- **A ledger records every artifact** with its prediction, and later its outcome. At twenty records per segment the window multipliers are replaced by observed latency; at thirty, each design target in the method is replaced by a measured benchmark.
 
 ## Where context comes from
 
@@ -68,9 +68,9 @@ The first line registers this repository as a marketplace named `fds`; the plugi
 
 Project memory is per repository, so a team that installs this way also shares one ledger and one set of ICP, GTM and Business Records.
 
-**Claude.ai and Cowork:** upload the `skills/forward-deployed-selling/` folder under Settings → Capabilities → Skills. The doctrine, protocols, schemas and examples work there; the commands, hooks and agents are Claude Code features.
+**Claude.ai and Cowork:** upload the `skills/forward-deployed-selling/` folder under Settings → Capabilities → Skills. The method, protocols, schemas and examples work there; the commands, hooks and agents are Claude Code features.
 
-**Your own agents:** import [`skills/forward-deployed-selling/schemas/`](skills/forward-deployed-selling/schemas/) for typed inputs and outputs, and `agents/doctrine-reviewer.md` as a reusable grader. The protocols are plain markdown.
+**Your own agents:** import [`skills/forward-deployed-selling/schemas/`](skills/forward-deployed-selling/schemas/) for typed inputs and outputs, and `agents/method-reviewer.md` as a reusable grader. The protocols are plain markdown.
 
 ## What this plugin runs, reads and sends
 
@@ -83,10 +83,10 @@ Everything the plugin executes is readable source in this repository.
 
 ## What is measured
 
-The plugin's eval suite (ten cases; seven scored at two runs each on November 3, 2026, before the two private-account cases were added) scores Claude with the plugin at 0.96 on the behaviors it enforces and the same model without it at 0.17; one case, refusing to relabel an estimate as fact, scores 1.0 either way. Performance figures inside the doctrine (response rates, cycle compression, artifact effort) carry `[design target]` until the ledger holds thirty records for that claim; `KNOWN_ISSUES.md` lists each one.
+The plugin's eval suite (ten cases; seven scored at two runs each on November 3, 2026, before the two private-account cases were added) scores Claude with the plugin at 0.96 on the behaviors it enforces and the same model without it at 0.17; one case, refusing to relabel an estimate as fact, scores 1.0 either way. Performance figures inside the method (response rates, cycle compression, artifact effort) carry `[design target]` until the ledger holds thirty records for that claim; `KNOWN_ISSUES.md` lists each one.
 
 ## About
 
-Angel Armendariz is a twenty-year enterprise sales practitioner and Innovation Advisor to Fortune 500 enterprises. Field work inside AWS, Saxony Partners and Endava shaped the doctrine; this plugin makes it executable. He is the author of *Forward Deployed Selling*.
+Angel Armendariz is a twenty-year enterprise sales practitioner and Innovation Advisor to Fortune 500 enterprises. Field work inside AWS, Saxony Partners and Endava shaped the method; this plugin makes it executable. He is the author of *Forward Deployed Selling*.
 
 Copyright 2026 Caerus Capital Group, LLC. Apache 2.0. The "Forward Deployed Selling" name and "FDS Certified" mark are held by Caerus Capital Group, LLC; see [license](https://forwarddeployedselling.com/license). Repository layout: [`ARCHITECTURE.md`](ARCHITECTURE.md). Contributing and evals: [`CONTRIBUTING.md`](CONTRIBUTING.md).

@@ -8,8 +8,8 @@
     {
       "name": "fds",
       "source": "./",
-      "description": "Operating doctrine for AI-era enterprise sales: thirteen /fds commands, enforcing hooks, four agents, typed records, connector maps, evals, and research that works on private companies."
+      "description": "Sell more, faster, without leaving Claude. Thirteen /fds commands research an account from what it publishes, write the thesis, score the deal and coach the next step. Every figure carries its source or method, and a hook blocks the rest."
     }
   ],
-  "description": "Forward Deployed Selling: the enterprise sales doctrine for the AI era, as a Claude Code plugin."
+  "description": "Forward Deployed Selling: the enterprise sales method for the AI era, as a Claude Code plugin."
 }

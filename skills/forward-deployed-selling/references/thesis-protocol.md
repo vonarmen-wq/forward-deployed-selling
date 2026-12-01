@@ -125,7 +125,7 @@ Five thesis gates, plus the five Output Standards counted separately. The gate r
 4. **Information content** — the prospect learns something they did not already know.
 5. **Pride Test** — if the prospect knew exactly how this was built, they would respect the work.
 
-Labeling is non-negotiable. A failure on any other gate is surfaced with the failing check named; shipping anyway is a Doctrinal Bypass per `canon.md`, confirmed and logged.
+Labeling is non-negotiable. A failure on any other gate is surfaced with the failing check named; shipping anyway is a Method Bypass per `canon.md`, confirmed and logged.
 
 ## Thesis template
 

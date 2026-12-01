@@ -9,7 +9,7 @@ gate: 3/3: every component classified Confirm / Correct / Ignore; Bridge updated
 
 Prerequisites: Thesis (five-component form per `references/thesis-protocol.md`, with its evidence table, stored response window W and `delivered_on`), the account's Context Stack (its Interaction layer holds the prospect's reaction; its Timing and Situation layers hold the new signal); and a captured, verifiable validation input drawn from them. A Stakeholder Profile is read when a pivot to a different stakeholder is in play.
 
-A thesis enters the prospect's hands as a hypothesis; the prospect's reaction converts it into shared analysis. Without revision a thesis is outbound marketing (send, hope, move on); with it the thesis is an analytical instrument (send, observe, refine, re-deliver), and the compounding of two or three revision cycles before a traditional seller's first formal meeting is where the doctrine's velocity advantage comes from. (Why: `foundations-appendix.md`.)
+A thesis enters the prospect's hands as a hypothesis; the prospect's reaction converts it into shared analysis. Without revision a thesis is outbound marketing (send, hope, move on); with it the thesis is an analytical instrument (send, observe, refine, re-deliver), and the compounding of two or three revision cycles before a traditional seller's first formal meeting is where the method's velocity advantage comes from. (Why: `foundations-appendix.md`.)
 
 ## Validation triggers
 
@@ -74,4 +74,4 @@ Revision log: v1 <date, trigger: initial> → v2 <date, trigger #, confirm[], co
 
 Pass count: 3/3 (classification complete, Bridge updated, Pride Test on the re-delivery). The thesis-protocol gates (5/5) carry forward to every revision.
 
-Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Doctrinal Bypass.
+Plus the five Output Standards. A failed check is named in the artifact's header. Shipping on a failed gate is a Method Bypass.

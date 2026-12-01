@@ -1,6 +1,6 @@
 # Context Stack
 
-Emitted by the `account-context` agent. Consumed by `/fds:thesis`, `/fds:profile`, `/fds:diagnose`, `/fds:score`, `/fds:coach`. The doctrine's five-layer input taxonomy, populated mechanically from memory, connectors, files and the public web, with every row carrying its source.
+Emitted by the `account-context` agent. Consumed by `/fds:thesis`, `/fds:profile`, `/fds:diagnose`, `/fds:score`, `/fds:coach`. The method's five-layer input taxonomy, populated mechanically from memory, connectors, files and the public web, with every row carrying its source.
 
 Stored at `fds/<account>/context-<date>.md`. Current for 14 days or until a new signal.
 
