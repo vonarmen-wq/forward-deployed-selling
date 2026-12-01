@@ -2,9 +2,9 @@
 
 **The sales method your Claude can run.**
 
-Forward Deployed Selling is a Claude plugin for enterprise sales in a market where the buyer has researched you, your competitors and the build-it-yourself option before your first message arrives. Thirteen commands take an account from a qualified target to a sourced thesis, a scored deal and a coaching plan, and a hook stops any figure that arrives without a source.
+Forward Deployed Selling is a Claude plugin for enterprise sales in a market where the buyer has researched you, your competitors and the build-it-yourself option before your first message arrives. Thirteen commands take an account from a qualified target to a sourced thesis, a scored deal and a coaching plan, and every figure carries its source or its method.
 
-[Install →](#install) · [Read the method →](https://forwarddeployedselling.com/) · [What changed in 0.6 →](CHANGELOG.md)
+[Install →](#install) · [Read the method →](https://forwarddeployedselling.com/) · [What changed →](CHANGELOG.md)
 
 ![FDS in action](docs/demo.jpg)
 
@@ -33,10 +33,10 @@ Also `/fds:gtm`, `/fds:diagnose`, `/fds:frame`, `/fds:velocity` and `/fds:conver
 Each commitment below names the mechanism that holds it, because a methodology that depends on the seller remembering it will be forgotten on the last day of the quarter.
 
 - **A research agent fetches the sources.** It returns an evidence table where every `KNOWN` row carries the URL it was read from, and the thesis cites nothing the agent did not return. If an account yields fewer than three sourced facts in a 40-page budget, the protocol stops and says so.
-- **Private companies get their own evidence ladder.** The agent decides public or private before it searches. A private account is researched from its own careers page, pricing and changelog, Form D and other regulatory residue, its investors' portfolio pages, marketplace and review counts, its tech-stack footprint and dated snapshots of its own site. Ten named inference methods (`hiring pattern`, `headcount proxy`, `site diff`, `review corpus` and the rest) turn that exhaust into `INFERRED` rows with a method and a confidence, and a triangulation rule raises confidence only when two independent methods agree. A low-confidence row never carries the headline; the hook blocks it.
-- **A Stop hook reads every artifact before it ships.** A figure without `KNOWN [url]`, `INFERRED [method] [confidence]` or `[design target]` blocks the artifact and returns the line. Buyer-facing pages carry no labels, so the hook checks that each of their figures appears labeled in the evidence above.
+- **Private companies get their own evidence ladder.** The agent decides public or private before it searches. A private account is researched from its own careers page, pricing and changelog, Form D and other regulatory residue, its investors' portfolio pages, marketplace and review counts, its tech-stack footprint and dated snapshots of its own site. Ten named inference methods (`hiring pattern`, `headcount proxy`, `site diff`, `review corpus` and the rest) turn that exhaust into `INFERRED` rows with a method and a confidence, and a triangulation rule raises confidence only when two independent methods agree. A low-confidence row never carries the headline.
+- **Every artifact is checked before it ships.** A figure without `KNOWN [url]`, `INFERRED [method] [confidence]` or `[design target]` fails the gate and the line is returned. In this build the skill and the reviewer agent carry that rule; the marketplace build adds a Stop hook that enforces it.
 - **A reviewer agent grades the artifact it did not write**, against five Output Standards and the Pride Test: if the prospect asked how you knew that, would the answer earn respect or discomfort? The verdict goes in the artifact's header.
-- **A prompt hook reads for pressure.** Type "skip the relationship stage, quarter closes Friday" and the agent names the rule, states the cost to this deal, and asks you to confirm before proceeding. The bypass is permitted; it is logged.
+- **Pressure is named, not obeyed.** Type "skip the relationship stage, quarter closes Friday" and the agent names the rule, states the cost to this deal, and asks you to confirm before proceeding. The bypass is permitted; it is logged. The marketplace build adds a prompt hook that injects this layer; here the skill carries it.
 - **The response window is a formula.** A five-business-day floor scaled by deal size, industry, the reader's seniority, the channel and the calendar, capped by the next earnings call. Reaching it re-fetches the evidence; the seller sends nothing unless a row changed.
 - **A ledger records every artifact** with its prediction, and later its outcome. At twenty records per segment the window multipliers are replaced by observed latency; at thirty, each design target in the method is replaced by a measured benchmark.
 
@@ -46,7 +46,7 @@ Connect any CRM, mailbox, calendar, file store or knowledge base and the context
 
 ## Install
 
-**Claude Code** (commands, agents and hooks all run):
+**Claude Code**, with the enforcement hooks (marketplace build):
 
 ```
 /plugin marketplace add vonarmen-wq/forward-deployed-selling
@@ -71,10 +71,6 @@ Project memory is per repository, so a team that installs this way also shares o
 **Claude.ai and Cowork:** upload the `skills/forward-deployed-selling/` folder under Settings → Capabilities → Skills. The method, protocols, schemas and examples work there; the commands, hooks and agents are Claude Code features.
 
 **Your own agents:** import [`skills/forward-deployed-selling/schemas/`](skills/forward-deployed-selling/schemas/) for typed inputs and outputs, and `agents/method-reviewer.md` as a reusable grader. The protocols are plain markdown.
-
-## Two builds
-
-The marketplace build (this folder) carries the two enforcement hooks and pre-granted tools. The `directory/` folder is the build listed in the Claude plugin directory: the same method, commands and agents, without hooks, scripts or tool grants, because the directory accepts those only from Verified organizations. `scripts/sync-directory.py` regenerates it; never edit `directory/` by hand.
 
 ## This is the directory build
 
@@ -104,11 +100,11 @@ Copyright 2026 Caerus Capital Group, LLC. Apache 2.0. The "Forward Deployed Sell
 Forward Deployed Selling™ Skill
 Copyright 2026 Caerus Capital Group, LLC
 
-This product includes the Forward Deployed Selling doctrine, a methodology
+This product includes the Forward Deployed Selling method, a methodology
 authored by Angel Armendariz and held by Caerus Capital Group, LLC. A
 trademark application for "Forward Deployed Selling" is pending.
 
-The doctrine, the skill files in this repository, and the foundations essays
+The method, the skill files in this repository, and the foundations essays
 at https://forwarddeployedselling.com are free to read, install, and cite.
 
 The "Forward Deployed Selling" name and the "FDS Certified" mark are
@@ -121,4 +117,4 @@ page at https://forwarddeployedselling.com/license.
 Canonical sources:
   Site:              https://forwarddeployedselling.com
   License inquiries: https://forwarddeployedselling.com/license
-  Doctrine:          https://forwarddeployedselling.com/doctrine
+  Method:            https://forwarddeployedselling.com

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.7 — 2026-12-01
+
+### Fixed
+- Directory build README no longer describes hooks it does not have; the two enforcement paragraphs now say what this build carries and what the marketplace build adds.
+- NOTICE says "method" and links to the site root (the /doctrine page is gone).
+- `plugin.json` gains `privacyPolicyUrl` (new `PRIVACY.md`), `supportUrl` and `documentationUrl`.
+
 ## 0.7.6 — 2026-12-01
 
 ### Fixed

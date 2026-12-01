@@ -4,7 +4,7 @@
 
 Forward Deployed Selling is a Claude plugin for enterprise sales in a market where the buyer has researched you, your competitors and the build-it-yourself option before your first message arrives. Thirteen commands take an account from a qualified target to a sourced thesis, a scored deal and a coaching plan, and a hook stops any figure that arrives without a source.
 
-[Install →](#install) · [Read the method →](https://forwarddeployedselling.com/) · [What changed in 0.6 →](CHANGELOG.md)
+[Install →](#install) · [Read the method →](https://forwarddeployedselling.com/) · [What changed →](CHANGELOG.md)
 
 ![FDS in action](docs/demo.jpg)
 
