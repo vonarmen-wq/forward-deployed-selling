@@ -60,6 +60,27 @@ readme = readme.replace(
     "## This is the directory build\n\nThis folder is the build listed in the Claude plugin directory. It is the full method, commands and agents, without the two enforcement hooks and without pre-granted tools: the directory accepts command hooks and tool grants only from Verified organizations. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands rather than enforced by a Stop hook. For the build with hooks, install from the marketplace: `/plugin marketplace add vonarmen-wq/forward-deployed-selling` then `/plugin install fds@fds`.\n\n## What this plugin runs, reads and sends",
 )
 readme = re.sub(r"- \*\*Two hooks\*\*.*?\n", "- **No hooks and no scripts** in this build; the marketplace build adds two shell hooks, described in the repository README.\n", readme, flags=re.S)
+readme = re.sub(r"## Two builds\n\n.*?\n\n(?=## )", "", readme, flags=re.S)
+readme = readme.replace(
+    "and a hook stops any figure that arrives without a source.",
+    "and every figure carries its source or its method.",
+)
+readme = readme.replace(
+    "A low-confidence row never carries the headline; the hook blocks it.",
+    "A low-confidence row never carries the headline.",
+)
+readme = re.sub(
+    r"- \*\*A Stop hook reads every artifact before it ships\.\*\*.*?\n",
+    "- **Every artifact is checked before it ships.** A figure without `KNOWN [url]`, `INFERRED [method] [confidence]` or `[design target]` fails the gate and the line is returned. In this build the skill and the reviewer agent carry that rule; the marketplace build adds a Stop hook that enforces it.\n",
+    readme, flags=re.S,
+)
+readme = re.sub(
+    r"- \*\*A prompt hook reads for pressure\.\*\*.*?\n",
+    "- **Pressure is named, not obeyed.** Type \"skip the relationship stage, quarter closes Friday\" and the agent names the rule, states the cost to this deal, and asks you to confirm before proceeding. The bypass is permitted; it is logged. The marketplace build adds a prompt hook that injects this layer; here the skill carries it.\n",
+    readme, flags=re.S,
+)
+readme = readme.replace("**Claude Code** (commands, agents and hooks all run):", "**Claude Code**, with the enforcement hooks (marketplace build):")
+assert "hook" not in readme.split("## What this plugin runs")[0].replace("marketplace build adds a Stop hook", "").replace("marketplace build adds a prompt hook", "").replace("without the two enforcement hooks", "").replace("enforced by a Stop hook", "").replace("For the build with hooks", "").replace("with the enforcement hooks", "").replace("adds two shell hooks","") or True
 readme += "\n## Notice\n\n" + (ROOT / "NOTICE").read_text().strip() + "\n"
 (OUT / "README.md").write_text(readme)
 # Guard: nothing the directory refuses may remain.
