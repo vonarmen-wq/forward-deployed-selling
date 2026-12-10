@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.13 — 2026-12-10
+
+### Fixed
+- Directory build ships no image. The directory's automated check refuses every image on a plugin that has never been published, placed and declared or not (0.7.9, 0.7.10 and 0.7.12 were each refused for it). The icon returns by appeal once a version is live. The marketplace build keeps `.claude-plugin/icon.png`.
+
 ## 0.7.12 — 2026-12-10
 
 ### Fixed
