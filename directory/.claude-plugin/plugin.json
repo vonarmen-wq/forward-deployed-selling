@@ -2,7 +2,7 @@
   "name": "fds",
   "displayName": "Forward Deployed Selling",
   "description": "Sales execution for Claude Code. Define your target customers, position your product and set your sales strategy once. Then, for any account, Claude researches the company, writes the message, scores the deal and coaches your next step to close it. Use when work touches accounts, deals, outreach, coaching or pipeline.",
-  "version": "0.7.10",
+  "version": "0.7.11",
   "author": {
     "name": "Angel Armendariz (Caerus Capital Group, LLC)",
     "url": "https://forwarddeployedselling.com",
@@ -19,7 +19,6 @@
     "coaching",
     "go-to-market"
   ],
-  "icon": "./icon.png",
   "privacyPolicyUrl": "https://github.com/vonarmen-wq/forward-deployed-selling/blob/main/PRIVACY.md",
   "supportUrl": "https://github.com/vonarmen-wq/forward-deployed-selling/issues",
   "documentationUrl": "https://github.com/vonarmen-wq/forward-deployed-selling#readme",

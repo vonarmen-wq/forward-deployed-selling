@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.11 — 2026-12-10
+
+### Fixed
+- Directory build ships no image at all. The directory's scan cannot check image files and refuses them on a plugin that has never been published, declared or not; 0.7.10 was refused again with the icon declared. The marketplace build keeps `icon.png`.
+
 ## 0.7.10 — 2026-12-09
 
 ### Fixed
