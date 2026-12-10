@@ -21,14 +21,14 @@ Sizing logic, each step labeled:
 
 | Step | Figure | Label |
 | --- | --- | --- |
-| B2B SaaS companies, $50M–$500M ARR, global | 2,400 | KNOWN [https://cloudindex.harborvale.example/2026-private-saas-census#arr-bands] |
+| B2B SaaS companies, $50M–$500M ARR, global | 2,400 | KNOWN [cloud-index listing] |
 | Share running outbound or hybrid motions with multi-stakeholder deals | 70% | INFERRED [sample of 120 public job-posting patterns] [medium] |
 | Share whose CRM data quality supports ingestion | 50% | INFERRED [implementation history, n=14 prior deployments] [low] |
 | Addressable subset | 2,400 × 0.70 × 0.50 = 840 | arithmetic |
 
 Addressable subset: 840 companies. Deal band: **Mid-market** ($50K–$500K ACV), typical committee 3–5, minimum FDRI 1.5 (canon).
 
-Disqualification signals checked. The segment excludes companies below the ARR floor (cycle complexity too low for the product to show value), above the ceiling (mature revenue-intelligence stacks already installed), without an outbound motion (different product fit), and with CRM data the platform cannot ingest. Budget authority is demonstrated: the three incumbents in the segment transact at comparable price points (KNOWN [https://cloudindex.harborvale.example/2026-sales-tech-pricing-survey]).
+Disqualification signals checked. The segment excludes companies below the ARR floor (cycle complexity too low for the product to show value), above the ceiling (mature revenue-intelligence stacks already added), without an outbound motion (different product fit), and with CRM data the platform cannot ingest. Budget authority is demonstrated: the three incumbents in the segment transact at comparable price points (KNOWN [company pricing page]).
 
 ### Persona
 
@@ -57,7 +57,7 @@ Secondary: targeted outbound to named accounts anchored on a value provocation p
 
 Tertiary: long-form essays on revenue operating-system design, indexed for search and AI-assistant retrieval; portfolio-level Awareness investment on a 6–12 month horizon.
 
-Saturation: three incumbents (Cairnstone, Fathom Revenue, Oriel Analytics) reach this persona through the same primary and secondary channels (KNOWN [https://cloudindex.harborvale.example/2026-sales-tech-pricing-survey#vendors]). Differentiation runs on the messaging anchor and value-provocation specificity; channel choice is shared with the incumbents. Share of voice through the tertiary channel is reachable at an editorial cadence of two essays a month.
+Saturation: three incumbents (Cairnstone, Fathom Revenue, Oriel Analytics) reach this persona through the same primary and secondary channels (KNOWN [company pricing page]). Differentiation runs on the messaging anchor and value-provocation specificity; channel choice is shared with the incumbents. Share of voice through the tertiary channel is reachable at an editorial cadence of two essays a month.
 
 Disqualification signals checked: touchpoint cost fits the Mid-market band; the seller has the content and seller capacity the mix requires; incumbents saturate but do not dominate the persona's attention.
 
@@ -69,7 +69,7 @@ The sentence reads as one motion. The persona is who in the market signs; the ch
 
 ### Gate results
 
-1. **Specificity.** Pass. 840 addressable companies out of a universe of roughly 30,000 B2B SaaS companies (KNOWN [https://cloudindex.harborvale.example/2026-private-saas-census#universe]), under 3% of the universe against the 10% [design target] ceiling.
+1. **Specificity.** Pass. 840 addressable companies out of a universe of roughly 30,000 B2B SaaS companies (KNOWN [cloud-index listing]), under 3% of the universe against the 10% [design target] ceiling.
 2. **Channel.** Pass. Touchpoint cost and expected response rates sum to a viable motion at Mid-market unit economics; capacity exists.
 3. **Persona-Authority.** Pass. Authority verified by role and ACV; the CRO fallback covers the deferral case.
 4. **Coherence.** Pass. Nothing in the sentence is bolted on.

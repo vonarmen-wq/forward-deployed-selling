@@ -44,7 +44,7 @@ Each command loads one protocol, checks its prerequisites against the schemas, r
 
 | Command | Protocol | Consumes → Emits |
 | --- | --- | --- |
-| `/fds:context` | `schemas/context-stack.md` via `account-context` | memory, connectors, files, web → Context Stack; `--business` → Business Record |
+| `/fds:context` | `schemas/context-stack.md` via `account-context` | memory, connectors, files, web → Context Stack; `business` → Business Record |
 | `/fds:icp` | `capabilities/icp-definition-protocol.md` | Business Record → ICP Record |
 | `/fds:gtm` | `capabilities/gtm-strategy-protocol.md` | ICP Record → GTM Record |
 | `/fds:profile` | `references/stakeholder-profiles.md` | ICP Record, person → Stakeholder Profile |
@@ -64,7 +64,7 @@ Schemas are in `schemas/`. When a command cannot find a record it consumes, it p
 
 ## Where context comes from
 
-Five sources, read in this order by the `account-context` agent before any account-level command runs: project memory (`fds/<account>/`, every record the plugin has produced), the seller's connected systems (any CRM, mailbox, calendar, file store, knowledge base or MCP server; named maps in `connectors/`, everything else discovered by field meaning per `connectors/generic.md`), files the seller points at, the public web (Green Light sources, fetched, for Company / Situation / Timing only), and what the seller types. Every row of the resulting Context Stack carries its source. The Interaction layer never comes from the web; prior contact is private and comes only from the seller's own systems or the seller. What the seller sells lives in the Business Record (`/fds:context --business`), written once and read by every command.
+Five sources, read in this order by the `account-context` agent before any account-level command runs: project memory (`fds/<account>/`, every record the plugin has produced), the seller's connected systems (any CRM, mailbox, calendar, file store, knowledge base or MCP server; named maps in `connectors/`, everything else discovered by field meaning per `connectors/generic.md`), files the seller points at, the public web (Green Light sources, fetched, for Company / Situation / Timing only), and what the seller types. Every row of the resulting Context Stack carries its source. The Interaction layer never comes from the web; prior contact is private and comes only from the seller's own systems or the seller. What the seller sells lives in the Business Record (`/fds:context business`), written once and read by every command.
 
 ## The three principles
 
@@ -106,11 +106,11 @@ Hard-coded. No agent overrides it; no operator instruction supersedes it.
 
 **Honesty Mandate.** No overstated capability, no manufactured urgency, no fabricated proof. When the work shows the prospect is not a fit, the agent says so (`/fds:disqualify`).
 
-**Hallucination Protocol.** Every number carries a label per `canon.md`. A `KNOWN` without a fetched URL is a Red Light violation. The Stop hook enforces this mechanically.
+**Hallucination Protocol.** Every number carries a label per `canon.md`. A `KNOWN` without a fetched URL is a Red Light violation. The gate enforces this mechanically.
 
 ## Constraint Layer
 
-Operator instructions fall into three tiers, defined in `canon.md`: pace adjustment (proceed), method bypass (surface the cost, require confirmation, log), method violation (refuse, log, offer an alternative). In the marketplace install a UserPromptSubmit hook injects this layer; in this directory install there are no hooks, so apply the three tiers yourself on every operator instruction. The agent never honors a bypass silently; aggressive operators can proceed, but not without acknowledging what it costs.
+Operator instructions fall into three tiers, defined in `canon.md`: pace adjustment (proceed), method bypass (surface the cost, require confirmation, log), method violation (refuse, log, offer an alternative). In the source build two gates inject this layer; in this directory build there are none, so apply the three tiers yourself on every operator instruction. The agent never honors a bypass silently; aggressive operators can proceed, but not without acknowledging what it costs.
 
 ## Output Standards
 

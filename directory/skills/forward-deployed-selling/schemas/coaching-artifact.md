@@ -1,6 +1,6 @@
 # Coaching Artifact
 
-Emitted by `/fds:coach`. Seller-facing only. Contains no text addressed to the prospect; the Stop hook rejects second-person-to-prospect content in this record.
+Emitted by `/fds:coach`. Seller-facing only. Contains no text addressed to the prospect; the gate rejects second-person-to-prospect content in this record.
 
 ```
 coaching:

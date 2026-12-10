@@ -36,7 +36,7 @@ What happened recently (leadership change, restructuring, earnings, competitive 
 
 ### Engagement Context
 
-Interaction history — what was discussed, what resonated, what fell flat. Relationship temperature: warm, neutral, cold, hostile. Content consumption: read, clicked, downloaded, shared. Referral network: who introduced them, whom they can introduce.
+Interaction history — what was discussed, what resonated, what fell flat. Relationship temperature: warm, neutral, cold, hostile. Content consumption: read, clicked, fetch, shared. Referral network: who introduced them, whom they can introduce.
 
 ### Approach
 

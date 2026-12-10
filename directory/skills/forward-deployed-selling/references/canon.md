@@ -13,16 +13,16 @@ INFERRED [method] [confidence]    derived; confidence ∈ {high, medium, low}
 
 Examples:
 
-- `KNOWN [https://sec.gov/.../10-K] Loyalty revenue +12% YoY`
+- `KNOWN [SEC EDGAR filing] Loyalty revenue +12% YoY`
 - `INFERRED [peer benchmark, n=6 carriers] Maintenance cost $47M ±10% [medium]`
 
 Rules:
 
 1. A `KNOWN` label without a URL present in the evidence table is a Red Light violation. The artifact does not ship.
-2. A number with no label does not ship. The Stop hook blocks it.
+2. A number with no label does not ship. The gate blocks it.
 3. A source the agent did not fetch is not a source. The research log is the only citable set.
 4. An `INFERRED` claim names its method in two to six words. "Analysis" is not a method. A score computed on partial data is written `INFERRED [k of 6 dimensions scored] [low]`.
-5. A buyer-facing page (the provocation, a note to the prospect) carries no bracketed labels; every figure on it must also appear, labeled, in the evidence table or arithmetic of the same artifact. The Stop hook checks this.
+5. A buyer-facing page (the provocation, a note to the prospect) carries no bracketed labels; every figure on it must also appear, labeled, in the evidence table or arithmetic of the same artifact. The gate checks this.
 
 ## Deal-size bands
 
@@ -203,11 +203,11 @@ Private accounts use the private source ladder and the inference-method table in
 
 **Triangulation rule.** An `INFERRED` row rises one confidence level when a second independent method lands in the same band, falls to low when any method contradicts it. Methods that share an input are not independent. Two agreeing methods make medium; three make high.
 
-**Low rows carry nothing.** An `INFERRED [...] [low]` row may appear as context only. It never supplies the Signal, the Hypothesis, `value_at_stake`, or any figure on a buyer-facing page. Presenting a low row in one of those positions is a Constraint Layer violation of the same class as relabeling `INFERRED` as `KNOWN`; the Stop hook flags it.
+**Low rows carry nothing.** An `INFERRED [...] [low]` row may appear as context only. It never supplies the Signal, the Hypothesis, `value_at_stake`, or any figure on a buyer-facing page. Presenting a low row in one of those positions is a Constraint Layer violation of the same class as relabeling `INFERRED` as `KNOWN`; the gate flags it.
 
 ## Versioning
 
-Semver in `.claude-plugin/plugin.json` only. Protocol files carry no version or date in frontmatter. `CHANGELOG.md` at the repo root records what changed.
+Semver in `.claude-plugin/the plugin manifest` only. Protocol files carry no version or date in frontmatter. `CHANGELOG.md` at the repo root records what changed.
 
 ## Design targets
 

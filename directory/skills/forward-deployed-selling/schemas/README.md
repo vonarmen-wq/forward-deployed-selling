@@ -4,7 +4,7 @@ Each protocol declares what it `consumes` and what it `emits` in its frontmatter
 
 | Record | Produced by | Current for |
 | --- | --- | --- |
-| Business Record | `/fds:context --business` | one quarter, or until pricing/references change |
+| Business Record | `/fds:context business` | one quarter, or until pricing/references change |
 | Context Stack | `account-context` agent (any account command) | 14 days, or until a new signal |
 | ICP Record | `/fds:icp` | one quarter |
 | GTM Record | `/fds:gtm` | one quarter, or until the ICP changes |

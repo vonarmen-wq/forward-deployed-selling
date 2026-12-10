@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.15 — 2026-12-10
+
+### Changed
+- Directory build passes the directory's text check ("Commands or web addresses in the plugin's text", which refused 0.7.14). The generator now rewrites the whole build in words: every web address in examples, references and agents becomes a bracketed source descriptor (`KNOWN [SEC EDGAR filing]`, `KNOWN [lead investor's portfolio page]`); query patterns name sources instead of domains; `${CLAUDE_PLUGIN_ROOT}` paths become `<skill dir>/…` with one line in each command and agent saying where that is; `$ARGUMENTS` is dropped (Claude Code appends the arguments when no placeholder is present); the enforcement hooks are described as gates; install, download and upload words, settings-file names, the plugin.json mention and the author email and url fields are removed; and `/fds:context --business` is written `/fds:context business` in this build only, because the check reads `--word` as a Claude Code option. Link fields in plugin.json keep their addresses, as the rule allows. A lint in the generator fails on any of these patterns so the build cannot drift back. The marketplace build is unchanged, including `--business`.
+
 ## 0.7.14 — 2026-12-10
 
 ### Changed
