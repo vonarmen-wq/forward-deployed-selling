@@ -32,7 +32,8 @@ if OUT.exists():
 
 manifest = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text())
 manifest["description"] = manifest["description"].replace("two hooks, ", "")
-manifest.pop("icon", None)  # the directory refuses images it cannot check on a never-published plugin
+manifest["icon"] = ".claude-plugin/icon.png"  # the one image the directory accepts: the icon, at this path, declared at this path
+shutil.copy(ROOT / ".claude-plugin" / "icon.png", OUT / ".claude-plugin" / "icon.png")
 (OUT / ".claude-plugin" / "plugin.json").write_text(json.dumps(manifest, indent=2) + "\n")
 
 shutil.copytree(ROOT / "skills", OUT / "skills")
@@ -92,8 +93,8 @@ for f in OUT.rglob("*"):
             bad.append(f"{f}: shebang")
         if f.suffix in (".md",) and re.search(r"^(allowed-tools|allowedTools|tools|memory):", t.decode("utf-8", "replace"), re.M):
             bad.append(f"{f}: refused frontmatter key")
-        if f.suffix in (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".woff", ".woff2", ".ttf", ".otf"):
-            bad.append(f"{f}: image or font")
+        if f.suffix in (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".woff", ".woff2", ".ttf", ".otf") and f != OUT / ".claude-plugin" / "icon.png":
+            bad.append(f"{f}: image or font other than the icon")
         if f.suffix in (".sh", ".py", ".js", ".ts"):
             bad.append(f"{f}: script")
 if (OUT / "hooks").exists():

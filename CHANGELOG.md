@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.12 — 2026-12-10
+
+### Fixed
+- Icon back at `.claude-plugin/icon.png` and declared at that exact path in `plugin.json`, which is the one image the directory accepts on a first submission (its 0.7.10 finding: "Icon isn't at .claude-plugin/icon.png"). Both builds.
+
 ## 0.7.11 — 2026-12-10
 
 ### Fixed
