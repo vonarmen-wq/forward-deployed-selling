@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.14 — 2026-12-10
+
+### Changed
+- Directory build cut to what the commands read at runtime, after the directory refused 0.7.13 for "too much text to check" (343 KB). Now 230 KB in 48 files: a short README with no links or shell commands, no foundations essays, no LICENSE file (license is set in plugin.json), four examples instead of nine, and only the generic connector map. Commands read an example only if it ships. The marketplace build is unchanged.
+
 ## 0.7.13 — 2026-12-10
 
 ### Fixed
