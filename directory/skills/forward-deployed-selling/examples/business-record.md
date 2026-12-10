@@ -50,7 +50,7 @@ business:
     - Two CRM platforms supported natively; any other CRM needs a migration first                                       stated by seller
     - Shows value only where the median cycle exceeds about 60 days; short-cycle motions see little                     stated by seller
   as_of:                2026-11-03
-  sources:              pricing rate card, win/loss summary, capacity plan (wiki, URLs above); product and limitation fields stated by seller
+  sources:              pricing rate card, win/loss summary, capacity plan (wiki, pages above); product and limitation fields stated by seller
 unknown:
   - Gross retention and net revenue retention (not supplied)
   - Implementation failure count (not supplied)

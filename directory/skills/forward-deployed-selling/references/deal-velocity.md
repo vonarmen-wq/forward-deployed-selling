@@ -99,7 +99,7 @@ The biggest delays are often inside the selling organization: legal re-reviewing
 | Decision trees for non-standard terms | Front-line decision authority | −1 to −2 weeks |
 | Pricing frameworks with pre-approved bands | Remove approval bottleneck | −3 to −5 days |
 | Reference architectures by industry | Compress solution design | −2 to −3 weeks |
-| Fast-start packages for standard deals | Eliminate custom scoping | −1 to −2 weeks |
+| Fast-start bundles for standard deals | Eliminate custom scoping | −1 to −2 weeks |
 | Searchable security questionnaire database | Pre-populate procurement | −1 to −2 weeks |
 | Standing approval for defined deal types | Remove executive bottleneck | −1 week |
 | War-room protocol for competitive situations | Rapid coordinated response | Situational |

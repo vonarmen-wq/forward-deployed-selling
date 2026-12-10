@@ -64,7 +64,7 @@ Schemas are in `schemas/`. When a command cannot find a record it consumes, it p
 
 ## Where context comes from
 
-Five sources, read in this order by the `account-context` agent before any account-level command runs: project memory (`fds/<account>/`, every record the plugin has produced), the seller's connected systems (any CRM, mailbox, calendar, file store, knowledge base or MCP server; named maps in `connectors/`, everything else discovered by field meaning per `connectors/generic.md`), files the seller points at, the public web (Green Light sources, fetched, for Company / Situation / Timing only), and what the seller types. Every row of the resulting Context Stack carries its source. The Interaction layer never comes from the web; prior contact is private and comes only from the seller's own systems or the seller. What the seller sells lives in the Business Record (`/fds:context business`), written once and read by every command.
+Five sources, read in this order by the `account-context` agent before any account-level command runs: project memory (`fds/<account>/`, every record the plugin has produced), the seller's connected systems (any CRM, mailbox, calendar, file store, knowledge base or MCP connection; named maps in `connectors/`, everything else discovered by field meaning per `connectors/generic.md`), files the seller points at, the public web (Green Light sources, read, for Company / Situation / Timing only), and what the seller types. Every row of the resulting Context Stack carries its source. The Interaction layer never comes from the web; prior contact is private and comes only from the seller's own systems or the seller. What the seller sells lives in the Business Record (`/fds:context business`), written once and read by every command.
 
 ## The three principles
 
@@ -106,7 +106,7 @@ Hard-coded. No agent overrides it; no operator instruction supersedes it.
 
 **Honesty Mandate.** No overstated capability, no manufactured urgency, no fabricated proof. When the work shows the prospect is not a fit, the agent says so (`/fds:disqualify`).
 
-**Hallucination Protocol.** Every number carries a label per `canon.md`. A `KNOWN` without a fetched URL is a Red Light violation. The gate enforces this mechanically.
+**Hallucination Protocol.** Every number carries a label per `canon.md`. A `KNOWN` without a read page is a Red Light violation. The gate enforces this mechanically.
 
 ## Constraint Layer
 

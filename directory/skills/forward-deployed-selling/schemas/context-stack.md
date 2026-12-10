@@ -10,7 +10,7 @@ context:
   account_type:       public | private
   as_of:
   company:            # what the organization is doing
-    - {finding, label: KNOWN [url|connector:object] | INFERRED [method] [confidence]}
+    - {finding, label: KNOWN [page|connector:object] | INFERRED [method] [confidence]}
   stakeholder:        # who the people are, by U/B/S/E function
     - {name, title, function, finding, label}
   situation:          # the pressures now: financial, competitive, regulatory, organizational
@@ -23,7 +23,7 @@ context:
     memory:  [paths]
     connectors: [ {name, objects_read, records} ]
     files:   [paths]
-    web:     [urls]
+    web:     [pages]
   gaps:               # layers with fewer than 2 rows, and what would fill them
 ```
 

@@ -24,7 +24,7 @@ Two frames, equal weight, sourced equivalently.
 Three sub-components, all required.
 
 1. **Direct consequences in the buyer's own KPIs.** Name the metric the buyer is compensated or recognized on. Model its trajectory under inaction against the buyer's disclosed numbers. "You'll fall behind" fails; "operating margin, disclosed at 14.2% in Q2 commentary, faces continued cost-of-revenue pressure the named peer set has already addressed" passes.
-2. **Peer comparison with named peers and cited moves.** Named competitors or comparable operators have taken the proposed action or paid for not taking it. Every peer claim is `KNOWN [url]` or `INFERRED [method] [confidence]`. "Your competitors are pulling ahead" is a FUD-test failure regardless of accuracy.
+2. **Peer comparison with named peers and cited moves.** Named competitors or comparable operators have taken the proposed action or paid for not taking it. Every peer claim is `KNOWN [page]` or `INFERRED [method] [confidence]`. "Your competitors are pulling ahead" is a FUD-test failure regardless of accuracy.
 3. **Competitive lag with a timeline anchor.** Quantify the lag in months, KPI delta or share. Anchor the timeline to the buyer's market dynamics, fiscal cycle or a named competitive event. "The window is closing" without an anchor is manufactured urgency.
 
 ### Frame 2 — Value of action
@@ -38,7 +38,7 @@ Two sub-components, both required.
 
 Every peer claim carries exactly one label per canon.md.
 
-- `KNOWN [url]`: documented in earnings transcripts, press releases, filings, hiring patterns, conference presentations.
+- `KNOWN [page]`: documented in earnings transcripts, press releases, filings, hiring patterns, conference presentations.
 - `INFERRED [method] [confidence]`: inferred from observable signals (job postings, leadership changes, vendor relationships, stack disclosures); method named in two to six words.
 - Fabricated peer behavior is a Red Light violation, equal in severity to an invented customer reference. An unsourceable claim is dropped.
 - Anonymized peer claims are acceptable only when the source exists and anonymization is required by NDA, privacy commitment or competitive sensitivity. Convenience is not a reason; name the peer.
@@ -77,7 +77,7 @@ Indicators 1–6: <none fired | indicator n fired → revised>
 
 ## Gate
 
-1. **Sourcing.** Every peer claim and numeric claim carries one label per canon.md. An unlabeled claim fails the Evidence standard and the artifact does not ship until it is labeled; a `KNOWN` label without a URL in the evidence table is the Red Light violation. Fabricated peer behavior is Red Light under Peer comparison sourcing above.
+1. **Sourcing.** Every peer claim and numeric claim carries one label per canon.md. An unlabeled claim fails the Evidence standard and the artifact does not ship until it is labeled; a `KNOWN` label without a page in the evidence table is the Red Light violation. Fabricated peer behavior is Red Light under Peer comparison sourcing above.
 2. **Anchoring.** Every value-of-action claim ties to the buyer's named public position. Generic upside fails; find the buyer's own anchor or drop the claim.
 3. **Constraint.** The framing operates within the buyer's named constraints (monetary, time, risk, feasibility). A proposition that asks the buyer to exceed budget, ignore covenants or accept publicly avoided risk fails; re-frame, or surface the constraint in the Bridge.
 4. **Symmetry.** Both frames are equally weighted and equally sourced. Heavy fear with light upside, or heavy upside with no cost, fails.

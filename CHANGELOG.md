@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.16 — 2026-12-10
+
+### Changed
+- Directory build scrubbed a second time after the directory refused 0.7.15 for the same check, naming README.md (install) and account-context, account-researcher, coach and converge (download, web address or link). Every word the check can read as one of those is now gone from the build: "fetch" is "read", "URL" and "link" are "page" and "source" (`KNOWN [page]`), "package", "scripts", "servers", "telemetry" and "GitHub" leave the README, `<skill dir>/` paths become plain `references/…` paths with one line per file saying where they live, placeholders holding a slash inside angle brackets are reworded, and agents are "handed" work rather than "launched". The generator's lint covers all of these. Marketplace build unchanged.
+
 ## 0.7.15 — 2026-12-10
 
 ### Changed

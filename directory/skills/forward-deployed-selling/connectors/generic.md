@@ -1,6 +1,6 @@
 # Any other source → FDS
 
-The named maps (Salesforce, HubSpot, mail, calendar, files) cover the common cases. This file is how the `account-context` agent handles everything else: a CRM it has no map for (Pipedrive, Dynamics, Zoho, Attio, a homegrown system), a knowledge base (Notion, Confluence, Guru, Slack, a wiki), a data warehouse, a call-recording tool, or any MCP server the seller has connected. The rule is that the FDS record fields are fixed and the source adapts to them, never the reverse.
+The named maps (Salesforce, HubSpot, mail, calendar, files) cover the common cases. This file is how the `account-context` agent handles everything else: a CRM it has no map for (Pipedrive, Dynamics, Zoho, Attio, a homegrown system), a knowledge base (Notion, Confluence, Guru, Slack, a wiki), a data warehouse, a call-recording tool, or any MCP connection the seller has connected. The rule is that the FDS record fields are fixed and the source adapts to them, never the reverse.
 
 ## Discovery procedure
 

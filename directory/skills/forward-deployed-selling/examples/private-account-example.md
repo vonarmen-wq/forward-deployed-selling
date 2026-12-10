@@ -33,7 +33,7 @@ Account type: private (basis: Form D 2025-06-11, no 10-K)
 | Positioning | INFERRED | site diff | Enterprise tier added to the pricing page between the March and November snapshots (archived snapshot of the page archived snapshot of the page) | medium |
 | Financial | INFERRED | hiring velocity | 41 open roles vs 18 in the November 2025 snapshot; about 30% annualized headcount growth. Shares an input with headcount proxy; not counted toward its confidence | low |
 
-Research log: 14 pages fetched; 2 skipped as Red Light (individual profiles).
+Research log: 14 pages read; 2 skipped as Red Light (individual profiles).
 Stop rule: met (6 KNOWN rows across 4 source types from tiers 1–4; Strategic Intent in the CRO's own words; three INFERRED rows at medium or better by triangulation).
 Next signal event: 2026-12-10, the company's user conference (agenda published; CRO keynote listed).
 

@@ -15,7 +15,7 @@ The Context Stack is the input taxonomy the researcher fills; the Profile Schema
 
 ## Profile Schema
 
-Five sections, built and maintained for every stakeholder in an active or target account. Every factual claim carries a `KNOWN [url]` or `INFERRED [method] [confidence]` label per `canon.md`.
+Five sections, built and maintained for every stakeholder in an active or target account. Every factual claim carries a `KNOWN [page]` or `INFERRED [method] [confidence]` label per `canon.md`.
 
 ### Identity
 
@@ -36,7 +36,7 @@ What happened recently (leadership change, restructuring, earnings, competitive 
 
 ### Engagement Context
 
-Interaction history — what was discussed, what resonated, what fell flat. Relationship temperature: warm, neutral, cold, hostile. Content consumption: read, clicked, fetch, shared. Referral network: who introduced them, whom they can introduce.
+Interaction history — what was discussed, what resonated, what fell flat. Relationship temperature: warm, neutral, cold, hostile. Content consumption: read, clicked, saved, shared. Referral network: who introduced them, whom they can introduce.
 
 ### Approach
 
@@ -61,7 +61,7 @@ Starting hypotheses only; the profile replaces them with evidence.
 | CFO | Risk mitigation, conservative projections, proof | Upside-only narratives, vague ROI | Risk-averse; needs numbers |
 | CTO | Architecture depth, team augmentation | Anything implying their work is replaced | Methodical; wants depth |
 | COO | Operational KPIs, throughput | Strategy and vision language | Metrics or nothing |
-| Chief Revenue Officer | Pipeline, growth, gross margin | Activity metrics without revenue link | Outcome-driven |
+| Chief Revenue Officer | Pipeline, growth, gross margin | Activity metrics without revenue source | Outcome-driven |
 | Chief Compliance Officer (Enabler) | Audit readiness, regulatory alignment | Anything that adds compliance burden | Conservative; every box checked |
 
 The machine never sends one message to the whole committee.
@@ -94,7 +94,7 @@ The machine does not infer cultural norms from nationality, ethnicity or any gro
 All five pass or the profile is not used in outreach.
 
 1. **Specificity** — at least one Decision Intelligence item and one Situational Context item that would be false for another holder of the same title.
-2. **Source** — every factual claim carries a `KNOWN [url]` present in the evidence table or an `INFERRED` label with method and confidence; zero unlabeled claims.
+2. **Source** — every factual claim carries a `KNOWN [page]` present in the evidence table or an `INFERRED` label with method and confidence; zero unlabeled claims.
 3. **Impression** — every source is one the stakeholder would consider legitimate if they saw the research log; no scraped private data, no inference from protected attributes.
 4. **Value** — the Approach section names a specific artifact or insight the stakeholder gains whether or not they respond.
 5. **Timing** — the Approach section cites a dated signal (event, filing, announcement) that justifies outreach now, and the approach names the Familiarity-class artifact the profile supports. Whether the account's Familiarity sub-score permits that artifact is the consuming command's check, not this gate's.
@@ -108,7 +108,7 @@ Function in deal: <User | Buyer | Sponsor | Enabler> (secondary: <…>)
 1. Identity
    Tenure: … | Background: … | Network: …
 2. Decision Intelligence
-   Public priorities: KNOWN [url] "…"
+   Public priorities: KNOWN [page] "…"
    Inferred priorities: INFERRED [method] … [confidence]
    Decides: <what they approve alone> | Defers to: <who they need>   (labeled)
    Decision pattern: … | Communication style: … | Triggers: …
@@ -118,8 +118,8 @@ Function in deal: <User | Buyer | Sponsor | Enabler> (secondary: <…>)
    History: … | Temperature: … | Content: … | Referrals: …
 5. Approach
    Lead with: … | Avoid: … | Proof points: … | Timing: <dated signal>
-   Message anchor: KNOWN [url] "<their own stated commitment>"
-   Seniority class: <Director | VP | C-suite | CEO/Board> | Channel: <warm-intro | email | linkedin | mail>
+   Message anchor: KNOWN [page] "<their own stated commitment>"
+   Seniority class: <Director | VP | C-suite | CEO or Board> | Channel: <warm-intro | email | linkedin | mail>
    Artifact supported: <thesis | value provocation | Bridge | value proposition>
 
 Incentive / Constraint grid
@@ -128,7 +128,7 @@ Incentive / Constraint grid
    Risk         incentive: …   constraint: …
    Feasibility  incentive: …   constraint: …
 
-Sources: <every URL cited above, deduplicated>
+Sources: <every page cited above, deduplicated>
 
 Gates: Specificity ☐ Source ☐ Impression ☐ Value ☐ Timing ☐   → <n>/5
 ```

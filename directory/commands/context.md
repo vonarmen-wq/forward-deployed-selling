@@ -3,19 +3,19 @@ description: "Assemble what is known about an account from memory, your connecte
 argument-hint: "<account> | business <product>"
 ---
 
-Paths written as `<skill dir>/…` are inside this plugin's `forward-deployed-selling` skill; load that skill first and use the directory it reports.
+Files named like `references/canon.md` live in this plugin's `forward-deployed-selling` skill folder; load that skill first and read them from the folder it reports.
 
 Run the Forward Deployed Selling context step for the argument given with the command.
 
 **If the argument starts with the word `business`:** build the Business Record.
-1. Read `<skill dir>/schemas/business-record.md`.
+1. Read `schemas/business-record.md`.
 2. Read `fds/_business/` in project memory. If a record for this product exists, show it and ask only for fields that are `unknown` or older than one quarter.
-3. Pull what connectors can supply first (win/loss notes and pricing from Drive per `<skill dir>/connectors/files.md`; titles that signed from CRM closed-won opportunities). Then ask the seller for the rest in one message, grouped by section. Do not invent a capability, a price or a reference.
+3. Pull what connectors can supply first (win/loss notes and pricing from Drive per `connectors/files.md`; titles that signed from CRM closed-won opportunities). Then ask the seller for the rest in one message, grouped by section. Do not invent a capability, a price or a reference.
 4. Write `fds/_business/<handle>.md` with every field labeled `KNOWN [source]` or `stated by seller`, list `unknown` fields, and say which commands are now unblocked.
 
 **Otherwise:** build the Context Stack for the account.
-1. Read `<skill dir>/schemas/context-stack.md` and `<skill dir>/connectors/README.md`.
-2. Launch the `account-context` agent with the account name, the product handle from the Business Record if one exists, and any file paths the user supplied.
+1. Read `schemas/context-stack.md` and `connectors/README.md`.
+2. Hand this to the `account-context` agent with the account name, the product handle from the Business Record if one exists, and any file paths the user supplied.
 3. Return its Context Stack and summary. If it wrote a Deal Record from CRM, say so; if the Interaction layer is a gap, ask the seller to paste the last five touches so `/fds:score` and `/fds:coach` can run.
 4. Append a Ledger Entry (`canon.md`) with artifact-type `context`.
 

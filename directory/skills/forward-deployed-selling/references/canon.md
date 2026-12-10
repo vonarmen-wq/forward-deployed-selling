@@ -7,7 +7,7 @@ Single source of truth for every term, label, band, threshold and formula the me
 Every numeric or factual claim in any artifact carries exactly one label.
 
 ```
-KNOWN [url]                       fact read from a fetched source; url is the page it was read from
+KNOWN [page]                       fact read from a read source; the page it was read from
 INFERRED [method] [confidence]    derived; confidence ∈ {high, medium, low}
 ```
 
@@ -18,9 +18,9 @@ Examples:
 
 Rules:
 
-1. A `KNOWN` label without a URL present in the evidence table is a Red Light violation. The artifact does not ship.
+1. A `KNOWN` label without a page present in the evidence table is a Red Light violation. The artifact does not ship.
 2. A number with no label does not ship. The gate blocks it.
-3. A source the agent did not fetch is not a source. The research log is the only citable set.
+3. A source the agent did not read is not a source. The research log is the only citable set.
 4. An `INFERRED` claim names its method in two to six words. "Analysis" is not a method. A score computed on partial data is written `INFERRED [k of 6 dimensions scored] [low]`.
 5. A buyer-facing page (the provocation, a note to the prospect) carries no bracketed labels; every figure on it must also appear, labeled, in the evidence table or arithmetic of the same artifact. The gate checks this.
 
@@ -191,7 +191,7 @@ Project memory, under `fds/`. Account records at `fds/<account>/<record>.md`; th
 
 ## Research budget
 
-The researcher stops when the evidence table holds ≥3 KNOWN rows with URLs across ≥2 source types and at least one Strategic Intent row, or after 40 fetched pages without reaching that. Agents have no clock; the budget is pages, not minutes.
+The researcher stops when the evidence table holds ≥3 KNOWN rows with pages across ≥2 source types and at least one Strategic Intent row, or after 40 read pages without reaching that. Agents have no clock; the budget is pages, not minutes.
 
 ## Private accounts
 
@@ -199,7 +199,7 @@ Every account carries `account_type: public | private`, decided by the researche
 
 Private accounts use the private source ladder and the inference-method table in `agents/account-researcher.md`. The method name in an `INFERRED` label must be one of those methods, written exactly (`INFERRED [hiring pattern] [medium]`).
 
-**Stop rule, private accounts.** ≥3 `KNOWN` rows with URLs across ≥2 source types from ladder tiers 1–4, at least one Strategic Intent row in a named executive's own words, and at least one `INFERRED` row at medium or better by the triangulation rule; or 40 fetched pages. Budget exhaustion returns the account to the Awareness action class exactly as for a public account.
+**Stop rule, private accounts.** ≥3 `KNOWN` rows with pages across ≥2 source types from ladder tiers 1–4, at least one Strategic Intent row in a named executive's own words, and at least one `INFERRED` row at medium or better by the triangulation rule; or 40 read pages. Budget exhaustion returns the account to the Awareness action class exactly as for a public account.
 
 **Triangulation rule.** An `INFERRED` row rises one confidence level when a second independent method lands in the same band, falls to low when any method contradicts it. Methods that share an input are not independent. Two agreeing methods make medium; three make high.
 
