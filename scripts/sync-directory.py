@@ -33,7 +33,7 @@ if OUT.exists():
 manifest = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text())
 manifest["description"] = manifest["description"].replace("two hooks, ", "")
 (OUT / ".claude-plugin" / "plugin.json").write_text(json.dumps(manifest, indent=2) + "\n")
-shutil.copy(ROOT / ".claude-plugin" / "icon.png", OUT / ".claude-plugin" / "icon.png") if (ROOT / ".claude-plugin" / "icon.png").exists() else None
+shutil.copy(ROOT / "icon.png", OUT / "icon.png")
 
 shutil.copytree(ROOT / "skills", OUT / "skills")
 skill = OUT / "skills" / "forward-deployed-selling" / "SKILL.md"

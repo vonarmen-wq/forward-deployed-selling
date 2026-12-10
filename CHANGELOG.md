@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.10 — 2026-12-09
+
+### Fixed
+- The directory's automated review refused 0.7.9 for "images the plugin doesn't need": the icon was bundled but not declared. `icon.png` now sits at the plugin root and `plugin.json` names it in `icon`, the field the directory reads.
+
 ## 0.7.9 — 2026-12-01
 
 ### Changed
