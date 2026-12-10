@@ -2,7 +2,7 @@
   "name": "fds",
   "displayName": "Forward Deployed Selling",
   "description": "Sales execution for Claude Code. Define your target customers, position your product and set your sales strategy once. Then, for any account, Claude researches the company, writes the message, scores the deal and coaches your next step to close it. Use when work touches accounts, deals, outreach, coaching or pipeline.",
-  "version": "0.7.12",
+  "version": "0.7.13",
   "author": {
     "name": "Angel Armendariz (Caerus Capital Group, LLC)",
     "url": "https://forwarddeployedselling.com",
