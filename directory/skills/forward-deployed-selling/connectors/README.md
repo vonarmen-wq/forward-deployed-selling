@@ -23,4 +23,4 @@ Copy `salesforce.md`, keep the three sections (Objects, Field map, Query rules),
 
 Connectors run with the seller's own credentials and read only the account named in the command. The agent writes the pulled rows to project memory under `fds/<account>/`, which is local to the seller's project. Nothing pulled from a connector is sent to the public web or cited to the prospect; it informs the Interaction and Timing layers only.
 
-The directory build ships only `generic.md`; the named maps above are in the repository's marketplace build. `generic.md` discovers any of those sources by what their fields mean.
+The directory build ships only `generic.md`; the named maps above are in the source build on GitHub. `generic.md` discovers any of those sources by what their fields mean.

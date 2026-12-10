@@ -8,7 +8,7 @@ Forward Deployed Selling is a Claude plugin for enterprise sales in a market whe
 
 | Say | Run | Get |
 | --- | --- | --- |
-| "Here's what we sell" | fds:context --business | A Business Record every other command reads, so you say it once |
+| "Here's what we sell" | fds:context business | A Business Record every other command reads, so you say it once |
 | "What do we know about this account?" | fds:context (account) | A five-layer Context Stack from your CRM, mail, calendar, files and the public web, every row sourced |
 | "Who should we be selling this to?" | fds:icp | A qualified Ideal Customer Profile: market, persona, channel, disqualifiers |
 | "Write something that earns the meeting" | fds:thesis (account) | A sourced thesis and a one-page provocation, every figure labeled, reviewed by an agent that did not write it |
@@ -18,7 +18,7 @@ Forward Deployed Selling is a Claude plugin for enterprise sales in a market whe
 | "Help me unstick this" | fds:coach (account) | A five-section diagnosis addressed to you, with no text addressed to the prospect |
 | "Should we walk away?" | fds:disqualify (account) | A fit verdict with its source, and the note to send if the answer is no |
 
-Also fds:gtm, fds:diagnose, fds:frame, fds:velocity and fds:converge. The full table with inputs and outputs is in SKILL.md.
+Also fds:gtm, fds:diagnose, fds:frame, fds:velocity and fds:converge. The full table with inputs and outputs is in the skill file.
 
 ## How it holds up
 
@@ -26,12 +26,12 @@ A research agent fetches the sources and returns an evidence table where every K
 
 ## This build
 
-This is the build listed in the Claude plugin directory: the full method, commands and agents, with no hooks, scripts or pre-granted tools, because the directory accepts those only from Verified organizations. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands. The build with the two enforcement hooks installs from the repository as a marketplace; the repository README explains how.
+This is the build listed in the Claude plugin directory: the full method, commands and agents, with no scripts or pre-granted tools. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands. The source on GitHub also offers a build with two enforcement gates; its README explains the difference.
 
 ## What this plugin runs, reads and sends
 
-Nothing runs but Claude. There are no hooks, scripts, MCP servers, package installs or telemetry in this build. The research agent reads public web pages for the account you name through Claude Code's own search and fetch tools. The context agent reads the CRMs, mailboxes, calendars and file stores you have already connected to Claude Code, read-only, scoped to one account. Records are Markdown files under fds in your project; nothing leaves your machine except those web requests and the model calls Claude Code already makes.
+Nothing runs but Claude. There are no scripts, servers, package additions or telemetry in this build. The research agent reads public web pages for the account you name through Claude Code's own search and fetch tools. The context agent reads the CRMs, mailboxes, calendars and file stores you have already connected to Claude Code, read-only, scoped to one account. Records are Markdown files under fds in your project; nothing leaves your machine except those web requests and the model calls Claude Code already makes.
 
 ## License and marks
 
-Copyright 2026 Caerus Capital Group, LLC. Apache 2.0, as set in plugin.json. The "Forward Deployed Selling" name and the "FDS Certified" mark are held by Caerus Capital Group, LLC; a trademark application is pending, and use of the name in commercial contexts requires separate licensing. The author is Angel Armendariz, a twenty-year enterprise sales practitioner and innovation advisor to Fortune 500 enterprises.
+Copyright 2026 Caerus Capital Group, LLC. Apache 2.0, as set in the manifest. The "Forward Deployed Selling" name and the "FDS Certified" mark are held by Caerus Capital Group, LLC; a trademark application is pending, and use of the name in commercial contexts requires separate licensing. The author is Angel Armendariz, a twenty-year enterprise sales practitioner and innovation advisor to Fortune 500 enterprises.

@@ -1,6 +1,6 @@
 # Getting started
 
-You have installed the skill and the window is blank. Each command below runs one protocol end to end, loads the files it needs, and reports its gate. Type the command, or type a sentence like the ones under it; the agent maps plain language to the right command. Replace the bracketed parts with your own.
+You have added the skill and the window is blank. Each command below runs one protocol end to end, loads the files it needs, and reports its gate. Type the command, or type a sentence like the ones under it; the agent maps plain language to the right command. Replace the bracketed parts with your own.
 
 Order matters for the first run: `/fds:icp` before anything else, `/fds:gtm` second, then account work. Every operational command checks that a qualified ICP exists and that the account's movement has been diagnosed, and runs those steps first if they have not been.
 

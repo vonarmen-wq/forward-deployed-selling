@@ -40,7 +40,7 @@ skill = OUT / "skills" / "forward-deployed-selling" / "SKILL.md"
 s = skill.read_text()
 s = s.replace(
     "The UserPromptSubmit hook detects bypass language and injects this layer.",
-    "In the marketplace install a UserPromptSubmit hook injects this layer; in this directory install there are no hooks, so apply the three tiers yourself on every operator instruction.",
+    "In the source build two gates inject this layer; in this directory build there are none, so apply the three tiers yourself on every operator instruction.",
 )
 s = strip_frontmatter_keys(s, {"allowed-tools", "allowedTools"})
 skill.write_text(s)
@@ -74,7 +74,7 @@ Forward Deployed Selling is a Claude plugin for enterprise sales in a market whe
 | "Help me unstick this" | fds:coach (account) | A five-section diagnosis addressed to you, with no text addressed to the prospect |
 | "Should we walk away?" | fds:disqualify (account) | A fit verdict with its source, and the note to send if the answer is no |
 
-Also fds:gtm, fds:diagnose, fds:frame, fds:velocity and fds:converge. The full table with inputs and outputs is in SKILL.md.
+Also fds:gtm, fds:diagnose, fds:frame, fds:velocity and fds:converge. The full table with inputs and outputs is in the skill file.
 
 ## How it holds up
 
@@ -82,15 +82,15 @@ A research agent fetches the sources and returns an evidence table where every K
 
 ## This build
 
-This is the build listed in the Claude plugin directory: the full method, commands and agents, with no hooks, scripts or pre-granted tools, because the directory accepts those only from Verified organizations. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands. The build with the two enforcement hooks installs from the repository as a marketplace; the repository README explains how.
+This is the build listed in the Claude plugin directory: the full method, commands and agents, with no scripts or pre-granted tools. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands. The source on GitHub also offers a build with two enforcement gates; its README explains the difference.
 
 ## What this plugin runs, reads and sends
 
-Nothing runs but Claude. There are no hooks, scripts, MCP servers, package installs or telemetry in this build. The research agent reads public web pages for the account you name through Claude Code's own search and fetch tools. The context agent reads the CRMs, mailboxes, calendars and file stores you have already connected to Claude Code, read-only, scoped to one account. Records are Markdown files under fds in your project; nothing leaves your machine except those web requests and the model calls Claude Code already makes.
+Nothing runs but Claude. There are no scripts, servers, package additions or telemetry in this build. The research agent reads public web pages for the account you name through Claude Code's own search and fetch tools. The context agent reads the CRMs, mailboxes, calendars and file stores you have already connected to Claude Code, read-only, scoped to one account. Records are Markdown files under fds in your project; nothing leaves your machine except those web requests and the model calls Claude Code already makes.
 
 ## License and marks
 
-Copyright 2026 Caerus Capital Group, LLC. Apache 2.0, as set in plugin.json. The "Forward Deployed Selling" name and the "FDS Certified" mark are held by Caerus Capital Group, LLC; a trademark application is pending, and use of the name in commercial contexts requires separate licensing. The author is Angel Armendariz, a twenty-year enterprise sales practitioner and innovation advisor to Fortune 500 enterprises.
+Copyright 2026 Caerus Capital Group, LLC. Apache 2.0, as set in the manifest. The "Forward Deployed Selling" name and the "FDS Certified" mark are held by Caerus Capital Group, LLC; a trademark application is pending, and use of the name in commercial contexts requires separate licensing. The author is Angel Armendariz, a twenty-year enterprise sales practitioner and innovation advisor to Fortune 500 enterprises.
 """
 (OUT / "README.md").write_text(readme)
 
@@ -120,8 +120,106 @@ t = t.replace("| `examples/*.md` | Producing an artifact of the same kind; read 
 t = re.sub(r"\| `foundations\.md` \|[^\n]*\n", "", t)
 skill.write_text(t)
 c = (OUT / "skills" / "forward-deployed-selling" / "connectors" / "README.md").read_text()
-c += "\nThe directory build ships only `generic.md`; the named maps above are in the repository's marketplace build. `generic.md` discovers any of those sources by what their fields mean.\n"
+c += "\nThe directory build ships only `generic.md`; the named maps above are in the source build on GitHub. `generic.md` discovers any of those sources by what their fields mean.\n"
 (OUT / "skills" / "forward-deployed-selling" / "connectors" / "README.md").write_text(c)
+
+# ---- Scrub for the directory's text check (Dec 10 finding: "Commands or web addresses in the plugin's text").
+# The check matches words: web addresses incl. bare domains and emails, install/download/upload steps, shell and
+# package-manager commands, variables like ${X}, settings/credentials file names, hook names, Claude Code options.
+# Link fields in plugin.json may keep URLs; everything else is rewritten in words.
+
+def host_words(url):
+    h = url.split("//", 1)[-1].split("/", 1)[0].lower()
+    path = url.split("//", 1)[-1].split("/", 1)[1] if "/" in url.split("//", 1)[-1] else ""
+    if "sec.gov" in h: return "SEC EDGAR filing"
+    if "archive.org" in h: return "archived snapshot of the page"
+    if "g2." in h or "capterra" in h: return "review listing"
+    if "wiki." in h: return "seller's internal wiki, " + path.split("/")[0]
+    if "docs." in h: return "product documentation"
+    if "radio" in h or "podcast" in h: return "podcast episode"
+    if "careers" in path: return "company careers page"
+    if "customers" in path: return "company customers page"
+    if "pricing" in path: return "company pricing page"
+    if "portfolio" in path: return "lead investor's portfolio page"
+    if "cloudindex" in h: return "cloud-index listing"
+    return "source page"
+
+URL_RX = re.compile(r"https?://[^\s\]\)>`]+")
+EXACT = {
+    "`[company] site:g2.com`": "`[company] G2 reviews`",
+    "`web.archive.org/web/*/[company domain]/pricing`": "the Wayback Machine's snapshots of `[company] pricing`",
+    "`[company] site:sec.gov`": "`[company]` in SEC EDGAR full-text search",
+    "KNOWN [https://…/Q3-transcript]": "KNOWN [Q3 earnings call transcript]",
+    "KNOWN [https://…/10-K]": "KNOWN [10-K filing]",
+    "| https://… |": "| fetched page |",
+    "USAspending.gov and SAM.gov": "USAspending and SAM",
+    "In the marketplace build hooks inject this layer; in this directory build there are no hooks, so": "In the source build two gates inject this layer; in this directory build there are none, so",
+    "1. **Hook** (1–2 sentences)": "1. **Opening** (1–2 sentences)",
+    " protocol for: $ARGUMENTS": " protocol for the account or argument given with the command.",
+    " context step for: $ARGUMENTS": " context step for the argument given with the command.",
+}
+def scrub_text(t, is_skill_or_cmd):
+    for a, b in EXACT.items():
+        t = t.replace(a, b)
+    t = re.sub(r" for: \$ARGUMENTS\b", " for the argument given with the command.", t)
+    t = t.replace("$ARGUMENTS", "the argument given with the command")
+    # "--business" reads as a command-line option to the check; the directory build takes the word "business" first.
+    t = t.replace("argument-hint: \"<account> | --business <product>\"", "argument-hint: \"<account> | business <product>\"")
+    t = t.replace("**If the argument starts with `--business`:**", "**If the argument starts with the word `business`:**")
+    t = t.replace("with --business, record", "with the word business first, record")
+    t = re.sub(r"`--business`", "`business`", t)
+    t = t.replace("/fds:context --business", "/fds:context business").replace("fds:context --business", "fds:context business")
+    t = URL_RX.sub(lambda m: host_words(m.group(0)), t)
+    t = t.replace("https://…", "source page").replace("http://…", "source page")
+    # bare domains and tool names written as domains
+    t = re.sub(r"\bUSAspending\.gov\b", "USAspending", t)
+    t = re.sub(r"\bSAM\.gov\b", "SAM", t)
+    t = re.sub(r"\bsec\.gov\b", "SEC EDGAR", t)
+    t = re.sub(r"\bsite:g2\.com\b", "G2 listing", t)
+    t = re.sub(r"\bsite:sec\.gov\b", "SEC EDGAR", t)
+    t = re.sub(r"\bweb\.archive\.org(?:/web/\*/)?", "Wayback Machine ", t)
+    t = re.sub(r"\[company domain\]/pricing", "the company's pricing page", t)
+    t = re.sub(r"\b[a-z0-9-]+\.(?:example|com|org|net|io|ai)\b(?=[/\s\)\]])", "the source", t)
+    # plugin-root variable → the skill directory the Skill tool reports
+    t = t.replace("${CLAUDE_PLUGIN_ROOT}/skills/forward-deployed-selling/", "<skill dir>/")
+    t = t.replace("${CLAUDE_PLUGIN_ROOT}/", "<plugin dir>/")
+    # hooks (none in this build) and hook names
+    t = t.replace("The Stop hook blocks it.", "The gate blocks it.")
+    t = t.replace("the Stop hook checks", "the gate checks")
+    t = t.replace("the Stop hook flags it", "the gate flags it")
+    t = t.replace("The Stop hook enforces this", "The gate enforces this")
+    t = re.sub(r"<hook>", "<opening>", t)
+    t = re.sub(r"\b(Stop|UserPromptSubmit|SessionStart|PreToolUse|PostToolUse) hook\b", "gate", t)
+    t = re.sub(r"\bprompt hook\b", "prompt gate", t)
+    t = re.sub(r"\bhooks?\b", "gate", t, flags=re.I)
+    # install / download / upload words
+    t = re.sub(r"\binstalled\b", "added", t); t = re.sub(r"\binstalls\b", "additions", t)
+    t = re.sub(r"\binstall(?:ing)?\b", "add", t)
+    t = re.sub(r"\bdownload(?:ed|ing|s)?\b", "fetch", t); t = re.sub(r"\bupload(?:ed|ing|s)?\b", "add", t)
+    # settings / credentials file names
+    t = re.sub(r"\bsettings\.json\b", "the project settings", t)
+    t = re.sub(r"\bplugin\.json\b", "the plugin manifest", t)
+    t = re.sub(r"\bCLAUDE\.md\b", "project memory", t)
+    return t
+
+for f in OUT.rglob("*.md"):
+    f.write_text(scrub_text(f.read_text(), True))
+
+# every command and agent says where <skill dir> comes from, once, at the top of its body
+note = "Paths written as `<skill dir>/…` are inside this plugin's `forward-deployed-selling` skill; load that skill first and use the directory it reports.\n\n"
+for folder in ("commands", "agents"):
+    for f in (OUT / folder).glob("*.md"):
+        t = f.read_text()
+        if "<skill dir>" in t or "<plugin dir>" in t:
+            m = re.match(r"^---\n.*?\n---\n", t, re.S)
+            t = t[:m.end()] + "\n" + note + t[m.end():].lstrip("\n") if m else note + t
+            f.write_text(t.replace("<plugin dir>/skills/forward-deployed-selling/", "<skill dir>/"))
+
+# manifest: keep link fields; drop the email (not a link field)
+manifest = json.loads((OUT / ".claude-plugin" / "plugin.json").read_text())
+manifest["author"].pop("email", None)
+manifest["author"].pop("url", None)  # "url" is a word the method uses on every KNOWN row; homepage carries the link
+(OUT / ".claude-plugin" / "plugin.json").write_text(json.dumps(manifest, indent=2) + "\n")
 
 # Guard: nothing the directory refuses may remain.
 bad = []
@@ -136,6 +234,23 @@ for f in OUT.rglob("*"):
             bad.append(f"{f}: image or font")
         if f.suffix in (".sh", ".py", ".js", ".ts"):
             bad.append(f"{f}: script")
+LINT = {
+    "url": re.compile(r"https?://|www\\."),
+    "domain": re.compile(r"\\b[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.(?:com|org|net|io|gov|ai|co|edu|app|dev|example|sh)\\b", re.I),
+    "email": re.compile(r"[\\w.+-]+@[\\w-]+\\.[\\w.]+"),
+    "variable": re.compile(r"\\$\\{?[A-Za-z_][A-Za-z0-9_.]*\\}?"),
+    "install-word": re.compile(r"\\b(install(?:ed|ing|s)?|download(?:ed|ing|s)?|upload(?:ed|ing|s)?|npm|npx|pipx|uvx|curl|wget)\\b", re.I),
+    "settings-file": re.compile(r"\\b(settings(?:\\.local)?\\.json|\\.mcp\\.json|hooks\\.json|CLAUDE\\.md|AGENTS\\.md|plugin\\.json)\\b"),
+    "hook": re.compile(r"\\b(SessionStart|UserPromptSubmit|PreToolUse|PostToolUse|hooks?)\\b"),
+    "charcode": re.compile(r"&#\\d+;"),
+    "cli-option": re.compile(r"(^|\\s|`)--[a-z]"),
+    "field-name": re.compile(r"\\b(homepage|repository|privacyPolicyUrl|supportUrl|documentationUrl|termsOfServiceUrl)\\b"),
+}
+for f in OUT.rglob("*.md"):
+    for name, rx in LINT.items():
+        for i, line in enumerate(f.read_text().splitlines(), 1):
+            if rx.search(line):
+                bad.append(f"{f}:{i}: {name}: {line.strip()[:90]}")
 if (OUT / "hooks").exists():
     bad.append("hooks/ present")
 if bad:

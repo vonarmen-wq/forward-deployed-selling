@@ -33,7 +33,7 @@ Minimum viable set: priorities 1, 2 and 6. The others add depth where the Hypoth
 
 ### Private accounts
 
-When the researcher flags `account_type: private`, the table above does not apply; the researcher's private source ladder and inference methods do, and the private stop rule in `canon.md` governs. Query patterns: `[company] careers`; `[company] pricing`; `[company] site:g2.com`; `[company] "Form D"`; `[investor name] portfolio [company]`; `[founder or CRO name] podcast`; `web.archive.org/web/*/[company domain]/pricing`; `[company] site:sec.gov` (a public customer or acquirer naming it). The Signal, the Hypothesis and `value_at_stake` draw only on `KNOWN` rows and on `INFERRED` rows at medium or better; the thesis states each method in the sentence that uses it ("your hiring suggests…"). The Thesis header carries `Account type: private`.
+When the researcher flags `account_type: private`, the table above does not apply; the researcher's private source ladder and inference methods do, and the private stop rule in `canon.md` governs. Query patterns: `[company] careers`; `[company] pricing`; `[company] G2 reviews`; `[company] "Form D"`; `[investor name] portfolio [company]`; `[founder or CRO name] podcast`; the Wayback Machine's snapshots of `[company] pricing`; `[company]` in SEC EDGAR full-text search (a public customer or acquirer naming it). The Signal, the Hypothesis and `value_at_stake` draw only on `KNOWN` rows and on `INFERRED` rows at medium or better; the thesis states each method in the sentence that uses it ("your hiring suggests…"). The Thesis header carries `Account type: private`.
 
 ### Stop rule
 
@@ -64,8 +64,8 @@ Good: "The downtime stems from the data-integration gap created by the 2022 acqu
 Every row carries exactly one label in canon's form:
 
 ```
-KNOWN [https://…/Q3-transcript] 15% unplanned downtime
-KNOWN [https://…/10-K] Apex acquisition completed Q2 2022
+KNOWN [Q3 earnings call transcript] 15% unplanned downtime
+KNOWN [10-K filing] Apex acquisition completed Q2 2022
 INFERRED [peer benchmark, n=6] Maintenance cost $47M ±10% [medium]
 INFERRED [comparable implementations] Unified data layer reduces downtime to 5% [high]
 ```
@@ -100,7 +100,7 @@ At delivery the agent computes W per `canon.md` (segment × industry × seniorit
 
 The delivery vehicle for a thesis, and a component of the Thesis record (`schemas/thesis.md`, `provocation`): one page, sixty seconds to consume, one specific insight, unrecyclable to any other prospect, no product pitch, no demo request, no meeting ask. The Thesis contains the provocation; `/fds:frame` emits a different artifact, the Value Proposition (`capabilities/value-proposition-framing.md`).
 
-1. **Hook** (1–2 sentences): the signal in the prospect's own words or context.
+1. **Opening** (1–2 sentences): the signal in the prospect's own words or context.
 2. **Insight** (2–3 sentences): the hypothesis with quantified value at stake.
 3. **Evidence summary** (2–3 sentences): how the conclusion was reached; transparent about method.
 4. **Bridge** (1 sentence).
@@ -143,7 +143,7 @@ Delivered on:           YYYY-MM-DD | null  (ship date unless the seller states o
 4. Value at stake   Cost of inaction: … | Value of action: … | Math: …
 5. Bridge       …
 
-Provocation:    <subject line> / <hook> / <insight> / <evidence summary> / <bridge>  (buyer-facing page; no bracketed labels)
+Provocation:    <subject line> / <opening> / <insight> / <evidence summary> / <bridge>  (buyer-facing page; no bracketed labels)
 Limitations:    <2–4 lines, seller-facing: where the solution falls short for this account>  (Trust Protocol briefing)
 
 Research log:   <urls fetched, source type each>

@@ -19,18 +19,18 @@ Account type: private (basis: Form D 2025-06-11, no 10-K)
 
 | Category | Label | Source / Method | Finding | Confidence |
 | --- | --- | --- | --- | --- |
-| Financial signal | KNOWN | https://sec.gov/Archives/edgar/data/0001999999/formd-2025-06.example | Series C, $64M, closed 2025-06-11; 17 months ago | — |
-| Financial signal | KNOWN | https://meridiangrowth.example/portfolio/halvard | Lead investor's portfolio page: "crossed $100M ARR in 2025" | — |
-| Strategic intent | KNOWN | https://revops-radio.example/episodes/212-halvard-cro | CRO Tomas Lindqvist, 2026-10-02: "we are rebuilding the forecast from the ground up this year; the board no longer accepts a number we cannot explain" | — |
-| Strategic intent | KNOWN | https://halvard.example/careers | Six open roles in revenue operations and sales systems, posted 2026-09-04 to 2026-10-28; requirements name Salesforce and Outreach | — |
-| Execution signal | KNOWN | https://halvard.example/customers | Two enterprise logos present in the March snapshot are absent in November | — |
-| Execution signal | KNOWN | https://g2.example/products/halvard/reviews | 212 reviews; 54 in the last six months | — |
+| Financial signal | KNOWN | SEC EDGAR filing | Series C, $64M, closed 2025-06-11; 17 months ago | — |
+| Financial signal | KNOWN | lead investor's portfolio page | Lead investor's portfolio page: "crossed $100M ARR in 2025" | — |
+| Strategic intent | KNOWN | podcast episode | CRO Tomas Lindqvist, 2026-10-02: "we are rebuilding the forecast from the ground up this year; the board no longer accepts a number we cannot explain" | — |
+| Strategic intent | KNOWN | company careers page | Six open roles in revenue operations and sales systems, posted 2026-09-04 to 2026-10-28; requirements name Salesforce and Outreach | — |
+| Execution signal | KNOWN | company customers page | Two enterprise logos present in the March snapshot are absent in November | — |
+| Execution signal | KNOWN | review listing | 212 reviews; 54 in the last six months | — |
 | Organizational | INFERRED | hiring pattern; agrees with executive move | Building a revenue-operations function from scratch: 6 roles in one function in 55 days, under a CRO appointed 2026-08 | high |
 | Financial | INFERRED | headcount proxy; agrees with funding cadence | Revenue band $110M–$160M: 540 employees × $200K–$300K per employee (peers: Corvid Systems, Aldera, Pinecrest FY25 10-Ks); consistent with the investor's ">$100M ARR" | medium |
 | Pain | INFERRED | review corpus | Forecast accuracy and pipeline visibility are the top complaint theme in 19 of the last 50 reviews | medium |
 | Systems | INFERRED | stack footprint | Runs Salesforce and Outreach; no conversation-intelligence or forecasting tool named anywhere on the careers page, docs or integrations page | medium |
 | Timing | INFERRED | funding cadence | Series C at 17 months against an 18–24-month cycle: a raise or an efficiency push is likely within two quarters | medium |
-| Positioning | INFERRED | site diff | Enterprise tier added to the pricing page between the March and November snapshots (https://web.archive.org/web/20260312/halvard.example/pricing, https://web.archive.org/web/20261118/halvard.example/pricing) | medium |
+| Positioning | INFERRED | site diff | Enterprise tier added to the pricing page between the March and November snapshots (archived snapshot of the page archived snapshot of the page) | medium |
 | Financial | INFERRED | hiring velocity | 41 open roles vs 18 in the November 2025 snapshot; about 30% annualized headcount growth. Shares an input with headcount proxy; not counted toward its confidence | low |
 
 Research log: 14 pages fetched; 2 skipped as Red Light (individual profiles).
@@ -39,7 +39,7 @@ Next signal event: 2026-12-10, the company's user conference (agenda published; 
 
 ### How the triangulation rule was applied
 
-- The revenue band started low (headcount proxy). Funding cadence is an independent method (Form D, not the careers page) and lands in the same band for a company seventeen months past its Series C (KNOWN [https://sec.gov/Archives/edgar/data/0001999999/formd-2025-06.example]); the row rises to medium. The investor's ">$100M ARR" is a `KNOWN` fact consistent with the band; it does not raise confidence further because a floor is not a band.
+- The revenue band started low (headcount proxy). Funding cadence is an independent method (Form D, not the careers page) and lands in the same band for a company seventeen months past its Series C (KNOWN [SEC EDGAR filing]); the row rises to medium. The investor's ">$100M ARR" is a `KNOWN` fact consistent with the band; it does not raise confidence further because a floor is not a band.
 - The RevOps initiative started medium (hiring pattern). Executive move is independent (press release, not the careers page) and agrees; the row rises to high.
 - Hiring velocity stays low because its only independent corroboration would be a second careers-page read, which shares the input.
 
@@ -47,11 +47,11 @@ Next signal event: 2026-12-10, the company's user conference (agenda published; 
 
 ## Thesis components
 
-**Situation.** Halvard crossed $100M ARR in 2025 (KNOWN [https://meridiangrowth.example/portfolio/halvard]) on a $64M Series C (KNOWN [https://sec.gov/Archives/edgar/data/0001999999/formd-2025-06.example]) and added an enterprise tier this year while two enterprise logos left the customers page (INFERRED [site diff] [medium]). A CRO appointed in August said on a podcast in October that the forecast is being rebuilt because the board "no longer accepts a number we cannot explain."
+**Situation.** Halvard crossed $100M ARR in 2025 (KNOWN [lead investor's portfolio page]) on a $64M Series C (KNOWN [SEC EDGAR filing]) and added an enterprise tier this year while two enterprise logos left the customers page (INFERRED [site diff] [medium]). A CRO appointed in August said on a podcast in October that the forecast is being rebuilt because the board "no longer accepts a number we cannot explain."
 
 **Priority.** A forecast the board will accept, before the next raise or the efficiency conversation that an 18–24-month funding cycle puts within two quarters.
 
-**Gap.** Six revenue-operations roles open in 55 days (KNOWN [https://halvard.example/careers]) say the function is being built from people, not yet from tooling: the stack is Salesforce and Outreach with no forecasting or conversation-intelligence layer named anywhere public. Hiring a team before the data layer exists is the sequence the ICP's review corpus complains about most.
+**Gap.** Six revenue-operations roles open in 55 days (KNOWN [company careers page]) say the function is being built from people, not yet from tooling: the stack is Salesforce and Outreach with no forecasting or conversation-intelligence layer named anywhere public. Hiring a team before the data layer exists is the sequence the ICP's review corpus complains about most.
 
 **Value at stake.** `value_at_stake`: 1.8 points of forecast accuracy in the first two quarters, INFERRED [peer benchmark: Corvid Systems FY25 10-K, forecast-accuracy disclosure at the same ARR, adjusted for mid-market mix] [medium]. The revenue band itself is medium and appears here as context only; no low row carries a figure in this section.
 
