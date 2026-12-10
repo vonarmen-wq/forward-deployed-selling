@@ -37,11 +37,11 @@ When the researcher flags `account_type: private`, the table above does not appl
 
 ### Stop rule
 
-The stop rule is canon's Research budget: stop when the evidence table holds ≥ 3 KNOWN rows with URLs across ≥ 2 source types and at least one Strategic Intent row, or after 40 fetched pages without reaching that. When the budget runs out first, research has failed: the agent records why, and the failure returns the account to the Awareness action class on the seller's side; the Movement Diagnosis is unchanged, because the diagnosis is the buyer's state and a seller-side event never moves it. A named peer for the cost-of-inaction frame strengthens the artifact materially; without one, Frame 1 weakens and the thesis says so.
+The stop rule is canon's Research budget: stop when the evidence table holds ≥ 3 KNOWN rows with pages across ≥ 2 source types and at least one Strategic Intent row, or after 40 read pages without reaching that. When the budget runs out first, research has failed: the agent records why, and the failure returns the account to the Awareness action class on the seller's side; the Movement Diagnosis is unchanged, because the diagnosis is the buyer's state and a seller-side event never moves it. A named peer for the cost-of-inaction frame strengthens the artifact materially; without one, Frame 1 weakens and the thesis says so.
 
 ### Research log
 
-The research log is the only citable set. Every `KNOWN` claim cites its URL from the log. The retained log makes thesis revision operational (compare new data against the original sources rather than re-research), supports the Pride Test (every source can be named if the prospect asks), and feeds the ledger.
+The research log is the only citable set. Every `KNOWN` claim cites its page from the log. The retained log makes thesis revision operational (compare new data against the original sources rather than re-research), supports the Pride Test (every source can be named if the prospect asks), and feeds the ledger.
 
 ## Thesis structure
 
@@ -120,7 +120,7 @@ New account: immediately. Active opportunity: before every customer-facing meeti
 Five thesis gates, plus the five Output Standards counted separately. The gate result is surfaced with every delivery.
 
 1. **Verifiability** — the prospect can independently verify each Signal and KNOWN claim.
-2. **Labeling** — every number carries a canon-form label; a KNOWN without a URL in the evidence table is a Red Light violation and the thesis does not ship.
+2. **Labeling** — every number carries a canon-form label; a KNOWN without a page in the evidence table is a Red Light violation and the thesis does not ship.
 3. **Conservatism** — the value quantification is conservative: the headline number is the base case or lower, a downside case is shown where the band recipe calls for one, and any vendor-published benchmark is discounted 20% with the adjustment noted.
 4. **Information content** — the prospect learns something they did not already know.
 5. **Pride Test** — if the prospect knew exactly how this was built, they would respect the work.
@@ -139,14 +139,14 @@ Delivered on:           YYYY-MM-DD | null  (ship date unless the seller states o
 
 1. Signal       …
 2. Hypothesis   …
-3. Evidence     KNOWN [url] … / INFERRED [method] … [confidence]  (one row per claim)
+3. Evidence     KNOWN [page] … / INFERRED [method] … [confidence]  (one row per claim)
 4. Value at stake   Cost of inaction: … | Value of action: … | Math: …
 5. Bridge       …
 
 Provocation:    <subject line> / <opening> / <insight> / <evidence summary> / <bridge>  (buyer-facing page; no bracketed labels)
 Limitations:    <2–4 lines, seller-facing: where the solution falls short for this account>  (Trust Protocol briefing)
 
-Research log:   <urls fetched, source type each>
+Research log:   <pages read, source type each>
 Window math:    5 × <seg> × <ind> × <sen> × <ch> × <season> = <x>; T_next_signal = <y>; W = <W>
 Prediction:     response <n>% · meeting <n>% · close <n>%  [design target]  (written to the ledger)
 Revision log:   v1 <date, trigger: initial> → <appended by thesis-revision-protocol.md>

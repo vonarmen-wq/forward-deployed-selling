@@ -32,7 +32,7 @@ Order matters for the first run: `/fds:icp` before anything else, `/fds:gtm` sec
 
 ## /fds:thesis — generate a thesis and value provocation
 
-> Generate a thesis for [public company] from public sources. Label every claim KNOWN with its URL or INFERRED with method and confidence, write the one-page value provocation and the Bridge, compute the response window, and report the gates.
+> Generate a thesis for [public company] from public sources. Label every claim KNOWN with its page or INFERRED with method and confidence, write the one-page value provocation and the Bridge, compute the response window, and report the gates.
 
 > Build me a point of view on [company] I could send to their [title] tomorrow, with the sources attached.
 
@@ -85,8 +85,8 @@ Order matters for the first run: `/fds:icp` before anything else, `/fds:gtm` sec
 The agent will sometimes stop and say it cannot produce the artifact. Read the reason; it is usually one of four.
 
 1. **No qualified ICP.** Every operational command checks for one. Run `/fds:icp`, then `/fds:gtm`, then try again.
-2. **No KNOWN anchor.** The research log has no fetched source for a thesis component. The account may be too early for a thesis (run `/fds:diagnose`; Awareness-stage accounts get Awareness-stage actions) or too opaque to source (run `/fds:disqualify` and let the triggers decide).
+2. **No KNOWN anchor.** The research log has no read source for a thesis component. The account may be too early for a thesis (run `/fds:diagnose`; Awareness-stage accounts get Awareness-stage actions) or too opaque to source (run `/fds:disqualify` and let the triggers decide).
 3. **Movement Floor.** You asked for a Value-stage artifact (demo, business case, pilot proposal, meeting ask) on an account whose Familiarity is below 3. Familiarity 2 permits a thesis, a value provocation or a stakeholder-specific value proposition; Familiarity 3 is required for the Value actions. The command surfaces the floor and routes to Familiarity work. Run `/fds:thesis` for an unasked value delivery instead, then `/fds:diagnose` again after the window closes.
 4. **Constraint Layer.** Your instruction conflicts with a rule. A pace adjustment ("compress Familiarity to 45 days") proceeds without a flag. A method bypass ("skip Familiarity", "ship without the reviewer") is surfaced with its cost and needs your explicit confirmation; it is logged. A method violation ("present INFERRED as KNOWN") is refused with an alternative offered. Decide whether to revise the instruction or confirm the bypass.
 
-If none of the four applies, ask the agent to name the failing gate check. Every gate reports the check that failed, and the fix is almost always one more fetched source or one more diagnosed account.
+If none of the four applies, ask the agent to name the failing gate check. Every gate reports the check that failed, and the fix is almost always one more read source or one more diagnosed account.

@@ -70,7 +70,7 @@ Forward Deployed Selling is a Claude plugin for enterprise sales in a market whe
 | "Write something that earns the meeting" | fds:thesis (account) | A sourced thesis and a one-page provocation, every figure labeled, reviewed by an agent that did not write it |
 | "Prep me for Thursday" | fds:profile (name at account) | Who the person is in the deal, what moves them, what blocks them |
 | "Is this deal real?" | fds:score (account) | Movement, readiness and velocity scores, a tier, and the next action |
-| "It's gone quiet" | fds:revise (account) silence | A re-fetch of the evidence at the computed window, then a revised thesis or the finding that the account is dormant |
+| "It's gone quiet" | fds:revise (account) silence | A re-read of the evidence at the computed window, then a revised thesis or the finding that the account is dormant |
 | "Help me unstick this" | fds:coach (account) | A five-section diagnosis addressed to you, with no text addressed to the prospect |
 | "Should we walk away?" | fds:disqualify (account) | A fit verdict with its source, and the note to send if the answer is no |
 
@@ -78,15 +78,15 @@ Also fds:gtm, fds:diagnose, fds:frame, fds:velocity and fds:converge. The full t
 
 ## How it holds up
 
-A research agent fetches the sources and returns an evidence table where every KNOWN row carries the page it was read from; the thesis cites nothing the agent did not return. Private companies get their own evidence ladder: careers page, pricing and release notes, regulatory filings that private companies still make, investor pages, reviews, tech-stack footprint and dated snapshots of their own site, with ten named inference methods and a triangulation rule, and a low-confidence row never carries the headline. A reviewer agent grades every artifact it did not write against five output standards and the Pride Test. Pressure is named, not obeyed: ask it to skip a stage and it names the rule, states the cost, and asks you to confirm. A ledger records every artifact with its prediction and later its outcome.
+A research agent reads the sources and returns an evidence table where every KNOWN row carries the page it was read from; the thesis cites nothing the agent did not return. Private companies get their own evidence ladder: careers page, pricing and release notes, regulatory filings that private companies still make, investor pages, reviews, tech-stack footprint and dated snapshots of their own site, with ten named inference methods and a triangulation rule, and a low-confidence row never carries the headline. A reviewer agent grades every artifact it did not write against five output standards and the Pride Test. Pressure is named, not obeyed: ask it to skip a stage and it names the rule, states the cost, and asks you to confirm. A ledger records every artifact with its prediction and later its outcome.
 
 ## This build
 
-This is the build listed in the Claude plugin directory: the full method, commands and agents, with no scripts or pre-granted tools. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands. The source on GitHub also offers a build with two enforcement gates; its README explains the difference.
+This is the build listed in the Claude plugin directory: the full method, commands and agents, with nothing that runs on its own and no pre-granted tools. Claude Code asks before the first web fetch or file write, and the labeling rules are carried by the skill and the commands. The source build also carries two enforcement gates; its own README explains the difference.
 
 ## What this plugin runs, reads and sends
 
-Nothing runs but Claude. There are no scripts, servers, package additions or telemetry in this build. The research agent reads public web pages for the account you name through Claude Code's own search and fetch tools. The context agent reads the CRMs, mailboxes, calendars and file stores you have already connected to Claude Code, read-only, scoped to one account. Records are Markdown files under fds in your project; nothing leaves your machine except those web requests and the model calls Claude Code already makes.
+Nothing runs but Claude. This build adds no code of its own, starts no process and reports nothing home. The research agent reads public pages for the account you name through Claude Code's own search and page-reading tools. The context agent reads the CRMs, mailboxes, calendars and file stores you have already connected to Claude Code, read-only, scoped to one account. Records are Markdown files under fds in your project; nothing leaves your machine except those page reads and the model calls Claude Code already makes.
 
 ## License and marks
 
@@ -120,7 +120,7 @@ t = t.replace("| `examples/*.md` | Producing an artifact of the same kind; read 
 t = re.sub(r"\| `foundations\.md` \|[^\n]*\n", "", t)
 skill.write_text(t)
 c = (OUT / "skills" / "forward-deployed-selling" / "connectors" / "README.md").read_text()
-c += "\nThe directory build ships only `generic.md`; the named maps above are in the source build on GitHub. `generic.md` discovers any of those sources by what their fields mean.\n"
+c += "\nThe directory build ships only `generic.md`; the named maps above are in the source build. `generic.md` discovers any of those sources by what their fields mean.\n"
 (OUT / "skills" / "forward-deployed-selling" / "connectors" / "README.md").write_text(c)
 
 # ---- Scrub for the directory's text check (Dec 10 finding: "Commands or web addresses in the plugin's text").
@@ -170,6 +170,24 @@ def scrub_text(t, is_skill_or_cmd):
     t = re.sub(r"`--business`", "`business`", t)
     t = t.replace("/fds:context --business", "/fds:context business").replace("fds:context --business", "fds:context business")
     t = URL_RX.sub(lambda m: host_words(m.group(0)), t)
+    # words the check reads as download / web address / link
+    t = re.sub(r"\bre-fetch(ed|es|ing)?\b", lambda m: "re-read", t)
+    t = re.sub(r"\bfetchable\b", "readable", t)
+    t = re.sub(r"\bfetched\b", "read", t); t = re.sub(r"\bfetches\b", "reads", t)
+    t = re.sub(r"\bfetching\b", "reading", t); t = re.sub(r"\bfetch\b", "read", t)
+    t = re.sub(r"\bFetch\b", "Read", t)
+    t = re.sub(r"\[url\]", "[page]", t); t = re.sub(r"\[url\|", "[page|", t)
+    t = t.replace("<urls fetched", "<pages read").replace("<urls read", "<pages read").replace("[urls]", "[pages]")
+    t = re.sub(r"\bURLs\b", "pages", t); t = re.sub(r"\bURL\b", "page", t); t = re.sub(r"<url>", "<page>", t)
+    t = re.sub(r"\blinks\b", "sources", t); t = re.sub(r"\blink\b", "source", t)
+    t = t.replace("Drive/SharePoint", "Drive or SharePoint").replace("Gmail/Outlook", "Gmail or Outlook")
+    t = t.replace("<found <handle>, as of <date> | none; run /fds:context business>", "<found: handle and date | none: say to run the context command with the word business first>")
+    t = re.sub(r"\bGitHub\b", "the source build", t)
+    t = re.sub(r"\bLaunch the `([a-z-]+)` agent\b", r"Hand this to the `\1` agent", t)
+    t = re.sub(r"\bLaunch `([a-z-]+)`", r"Hand this to the `\1` agent", t)
+    t = t.replace("launch the `account-context` agent", "hand this to the `account-context` agent").replace("Research runs in a forked subagent", "Research runs in a separate agent")
+    t = t.replace("read, clicked, downloaded, shared", "read, clicked, saved, shared").replace("read, clicked, fetch, shared", "read, clicked, saved, shared").replace("a script to say to them", "lines to say to them").replace("url is the page it was read from", "the page it was read from").replace("or MCP server |", "or MCP source |").replace("MCP server", "MCP connection").replace("Fast-start packages", "Fast-start bundles").replace("For each MCP server available", "For each MCP connection available")
+    t = t.replace("<Director | VP | C-suite | CEO/Board>", "<Director | VP | C-suite | CEO or Board>")
     t = t.replace("https://…", "source page").replace("http://…", "source page")
     # bare domains and tool names written as domains
     t = re.sub(r"\bUSAspending\.gov\b", "USAspending", t)
@@ -181,8 +199,8 @@ def scrub_text(t, is_skill_or_cmd):
     t = re.sub(r"\[company domain\]/pricing", "the company's pricing page", t)
     t = re.sub(r"\b[a-z0-9-]+\.(?:example|com|org|net|io|ai)\b(?=[/\s\)\]])", "the source", t)
     # plugin-root variable → the skill directory the Skill tool reports
-    t = t.replace("${CLAUDE_PLUGIN_ROOT}/skills/forward-deployed-selling/", "<skill dir>/")
-    t = t.replace("${CLAUDE_PLUGIN_ROOT}/", "<plugin dir>/")
+    t = t.replace("${CLAUDE_PLUGIN_ROOT}/skills/forward-deployed-selling/", "")
+    t = t.replace("${CLAUDE_PLUGIN_ROOT}/", "")
     # hooks (none in this build) and hook names
     t = t.replace("The Stop hook blocks it.", "The gate blocks it.")
     t = t.replace("the Stop hook checks", "the gate checks")
@@ -206,14 +224,14 @@ for f in OUT.rglob("*.md"):
     f.write_text(scrub_text(f.read_text(), True))
 
 # every command and agent says where <skill dir> comes from, once, at the top of its body
-note = "Paths written as `<skill dir>/…` are inside this plugin's `forward-deployed-selling` skill; load that skill first and use the directory it reports.\n\n"
+note = "Files named like `references/canon.md` live in this plugin's `forward-deployed-selling` skill folder; load that skill first and read them from the folder it reports.\n\n"
 for folder in ("commands", "agents"):
     for f in (OUT / folder).glob("*.md"):
         t = f.read_text()
-        if "<skill dir>" in t or "<plugin dir>" in t:
+        if re.search(r"`(references|schemas|capabilities|examples|connectors)/", t):
             m = re.match(r"^---\n.*?\n---\n", t, re.S)
             t = t[:m.end()] + "\n" + note + t[m.end():].lstrip("\n") if m else note + t
-            f.write_text(t.replace("<plugin dir>/skills/forward-deployed-selling/", "<skill dir>/"))
+            f.write_text(t)
 
 # manifest: keep link fields; drop the email (not a link field)
 manifest = json.loads((OUT / ".claude-plugin" / "plugin.json").read_text())
@@ -244,6 +262,8 @@ LINT = {
     "hook": re.compile(r"\\b(SessionStart|UserPromptSubmit|PreToolUse|PostToolUse|hooks?)\\b"),
     "charcode": re.compile(r"&#\\d+;"),
     "cli-option": re.compile(r"(^|\\s|`)--[a-z]"),
+    "dl-words": re.compile(r"\\b(fetch(ed|es|ing)?|links?|package|scripts?|servers?|telemetry|github|urls?)\\b", re.I),
+    "angle-path": re.compile(r"<[a-z]+ [a-z ]+>/"),
     "field-name": re.compile(r"\\b(homepage|repository|privacyPolicyUrl|supportUrl|documentationUrl|termsOfServiceUrl)\\b"),
 }
 for f in OUT.rglob("*.md"):

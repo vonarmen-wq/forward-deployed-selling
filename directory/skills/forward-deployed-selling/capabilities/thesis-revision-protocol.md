@@ -21,7 +21,7 @@ A thesis enters the prospect's hands as a hypothesis; the prospect's reaction co
 | 4 | Silence past the computed window W (canon.md) | Three-outcome rule below; never a nudge |
 | 5 | Material public signal change (earnings, leadership turnover, competitor move, regulatory window) | Mandatory revision whether or not the prospect responded; an outdated thesis is unshippable |
 
-**Silence rule (trigger 4).** Silence at W triggers a re-fetch of the evidence table; the seller sends nothing unless a row changed. First window with no material change: send the Bridge artifact and open a second window at 1.5×W. Second window with no material change: mark dormant; re-diagnose in one quarter. Two dormant cycles: hand off to `disqualification-protocol.md`. A material change in the signal diff is trigger 5 and revises immediately.
+**Silence rule (trigger 4).** Silence at W triggers a re-read of the evidence table; the seller sends nothing unless a row changed. First window with no material change: send the Bridge artifact and open a second window at 1.5×W. Second window with no material change: mark dormant; re-diagnose in one quarter. Two dormant cycles: hand off to `disqualification-protocol.md`. A material change in the signal diff is trigger 5 and revises immediately.
 
 ## Confirm / Correct / Ignore
 

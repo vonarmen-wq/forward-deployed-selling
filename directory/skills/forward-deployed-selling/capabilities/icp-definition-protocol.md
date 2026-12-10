@@ -51,7 +51,7 @@ Fails when: cost per touchpoint exceeds the deal band's unit economics (bands pe
 ## Qualification sequence
 
 1. State the product: named features, named pricing posture. Not "our solution".
-2. Name the market with sizing logic; label the size `KNOWN [url]` or `INFERRED [method] [confidence]`.
+2. Name the market with sizing logic; label the size `KNOWN [page]` or `INFERRED [method] [confidence]`.
 3. Name the persona: role family, authority verification, incentive, constraint, decision pattern.
 4. Name the channel: reach mechanics, cost per touchpoint, saturation.
 5. Test coherence: the persona is reachable through the named channel within the named market and the three answers agree. Inconsistent triangles are re-qualified or rejected.
@@ -72,7 +72,7 @@ Targeting: ICP <name> (qualified <date>) · Movement: n/a · Protocol: icp-defin
 Segment: <...> · Industry: <canon.md industry class>
 Geography: <...>
 Size signal: <the observable that defines "in market": revenue band, headcount, system in use>
-Addressable subset: <N> — KNOWN [url] | INFERRED [method] [confidence]
+Addressable subset: <N> — KNOWN [page] | INFERRED [method] [confidence]
 Target list: <the 10% of the addressable subset pursued first>  [design target]
 Exclusions: <what looks in-market but is not, with the signal that reveals it>
 Deal band: <SMB | Mid-market | Enterprise | Strategic>

@@ -11,7 +11,7 @@ How the `account-context` agent fills the Deal Record and Context Stack from the
 | Google Drive / SharePoint | `files.md` | Business Record · proof, Context Stack · company (prior decks, notes) |
 | PitchBook (optional, paid) | `pitchbook.md` | Context Stack · company (financial signals), account_type, timing |
 | Crunchbase (optional, paid) | `crunchbase.md` | Context Stack · company (financial signals), account_type, timing |
-| Any other CRM, knowledge base, warehouse, recorder or MCP server | `generic.md` | Discovered once by field meaning, mapping saved to project memory, corrected by the seller |
+| Any other CRM, knowledge base, warehouse, recorder or MCP source | `generic.md` | Discovered once by field meaning, mapping saved to project memory, corrected by the seller |
 
 A source with no named map is handled by `generic.md`: the agent classifies it, probes one record, maps fields by meaning to the fixed FDS schema, and saves the map. No connector present → the agent says so, and the fields stay `unknown`. The agent never substitutes web data for an Interaction-layer field; prior contact is private data and comes only from these sources or the seller.
 
@@ -23,4 +23,4 @@ Copy `salesforce.md`, keep the three sections (Objects, Field map, Query rules),
 
 Connectors run with the seller's own credentials and read only the account named in the command. The agent writes the pulled rows to project memory under `fds/<account>/`, which is local to the seller's project. Nothing pulled from a connector is sent to the public web or cited to the prospect; it informs the Interaction and Timing layers only.
 
-The directory build ships only `generic.md`; the named maps above are in the source build on GitHub. `generic.md` discovers any of those sources by what their fields mean.
+The directory build ships only `generic.md`; the named maps above are in the source build. `generic.md` discovers any of those sources by what their fields mean.

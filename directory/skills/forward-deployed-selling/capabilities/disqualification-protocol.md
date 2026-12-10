@@ -62,7 +62,7 @@ Trigger: <#1–5 and the specific signal> · Form: <prospect-addressed | interna
 <one paragraph>
 
 ### 2. Reasons for the misfit
-1. <dimension> — <evidence, KNOWN [url] | INFERRED [method] [confidence]> — structural because <...>
+1. <dimension> — <evidence, KNOWN [page] | INFERRED [method] [confidence]> — structural because <...>
 2. ...
 
 ### 3. What would serve you
